@@ -149,9 +149,30 @@ ending `.local`, and names with no dot, such as `http://nas/`. This applies to e
 setting turns it off. To put a script in the world's assets, use **Edit** > **Asset Browser** in Darkride.
 
 In 1.1.3, the same goes for models, images, sounds and a world's other files: an address that names a file on a
-computer (`file:///Users/me/car.glb`, `C:\models\car.glb`, or a bare file name) works only while you test on your own
-computer or home network. Elsewhere the thing shows without it, for everyone. Upload the file (to the world's assets,
-My Files or your own web server) and use its web address.
+computer (`file:///Users/me/car.glb`, `C:\models\car.glb`, or a bare file name) works only while you test on this
+computer (a world at `localhost`, or opened from a world file here). Elsewhere the thing shows without it, for
+everyone. Upload the file (to the world's assets, My Files or your own web server) and use its web address.
+
+### Testing on another computer of your network
+
+On a NAS, a second PC or a Raspberry Pi, Darkride treats a world there like one from the internet. It can't use
+`file:` addresses or services on your computer, so serve its models, pictures and scripts from the world's asset
+server or a web address. If the world's scripts need to reach that computer's own web addresses (http, https, ws,
+wss), trust that computer: start Darkride with the environment variable `DARKRIDE_LAN_WORLD_ALLOW_LIST` set to its IP
+address, such as `192.168.1.20` (several: separate them with commas). Trusting it adds only the web addresses of the
+computers you trust. Only private addresses on your own network count (such as 192.168.x.x or 10.x.x.x), and names
+like `nas.local` don't; Darkride's log says why when it leaves one out. If the world runs on this computer, open it
+at `localhost`: this computer's own network address doesn't count, even when listed.
+
+To trust it for one start:
+
+- **Mac:** quit Darkride, then in Terminal:
+  `DARKRIDE_LAN_WORLD_ALLOW_LIST=192.168.1.20 /Applications/Darkride.app/Contents/MacOS/Darkride`
+- **Windows:** quit Darkride, then open PowerShell in the folder you unzipped Darkride to (or
+  `cd "<the folder you unzipped Darkride to>"`), and run `$env:DARKRIDE_LAN_WORLD_ALLOW_LIST = "192.168.1.20"`,
+  then `& ".\Darkride.exe"` from the same window.
+
+Darkride reads it once when it starts, so quit and reopen after a change.
 
 ## Update to a new version
 

@@ -143,7 +143,8 @@ Darkride see it where you use it (your avatar, your worlds); it can't be opened 
 - Visitors need Darkride 1.1 or newer to see private files.
 
 An address that names a file on your computer (such as `file:///Users/me/car.glb` or `C:\models\car.glb`) works
-only while you test on your own computer or home network. In your world on Darkride's servers, the thing shows
+only while you test on this computer (a world at `localhost`, or opened from a world file here). In your world on
+Darkride's servers, the thing shows
 without it, for everyone, you too. Upload the file to My Files and use its link instead.
 
 **Videos on screens.** A web page in your world (a Web entity) plays YouTube videos and WebM files. MP4 files
