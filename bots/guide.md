@@ -121,6 +121,10 @@ An agent script uses the same scripting API as the rest of Darkride. The pieces 
 | wear a hat or a costume | `Avatar.attach(modelURL, jointName, offset, rotation, scale)`: drawn on the joint by everyone, scaled with the avatar (OBJ, FBX and glTF work) |
 | be clicked | avatars can't be clicked; put a see-through box (`alpha: 0`) round the bot with a client entity script whose `clickDownOnEntity` (and `startFarTrigger` for hand controllers) sends the bot a message |
 
+An agent with no avatar of its own wears the default avatar and animates; set `Avatar.skeletonModelURL` to give it a
+different look. (On servers older than 1.1.5, such an agent's arms may bend oddly, and one set to the built-in
+mannequin model stands still.)
+
 A small example, a greeter that walks up to the nearest person, says a recorded line, and leads them to a spot:
 
 ```js
@@ -199,8 +203,6 @@ another, pausing when the visitor falls behind: the standard drama manager patte
   (`var n = Avatar.displayName; Avatar.displayName = n + " "; Avatar.displayName = n; Avatar.skeletonModelURL = BODY +
   "?again";`, four times, 3 s apart). Do it before it walks: while its body reloads, its joints show their default
   pose (the arms snap out) for a moment.
-- **An agent with no body model can't animate**: without `Avatar.skeletonModelURL` it has no skeleton. Give it a model
-  until the default mannequin ships.
 - **Things parented to the bot's own avatar never appear** (an entity with `parentID: Agent.sessionUUID`). Wear things
   with `Avatar.attach` instead, and move a free-standing label yourself.
 - **Don't pose joints by hand on agents yet.** On today's servers it's unsafe both ways: by index it bends the wrong
