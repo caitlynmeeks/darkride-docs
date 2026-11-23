@@ -67,11 +67,6 @@ What doesn't work yet in Darkride 1.1.4.4, and what to do instead. Found somethi
 - **In Darkside on a 144 Hz display, the frame rate can switch between 144 and 72** a few times in your first minute or
   two. It settles at 72 after that. (In heavy worlds, Darkride runs at half a 144 Hz display's rate on purpose, to keep
   the view smooth.)
-- **Changing your display's refresh rate while Darkride is open can freeze the picture, and Quit then doesn't work.**
-  Quit Darkride first, change the rate, then open it again. If the picture has already frozen, force quit Darkride
-  (press Option-Command-Esc, choose Darkride, then **Force Quit**); anything unsaved is lost. A display switching mode
-  on its own (waking up, or a cable plugged back in) may do it too. A fix is on its way. Seen on a Mac; not checked on
-  Windows yet ([#87](https://github.com/caitlynmeeks/darkride-interface/issues/87)).
 
 ## Make
 
@@ -81,11 +76,6 @@ What doesn't work yet in Darkride 1.1.4.4, and what to do instead. Found somethi
 
 ## Avatars
 
-- **If you turn on face tracking while you wear an avatar with many bones, such as many avatars from Unity packages,
-  other people don't see your face expressions.** The same happens to a face a script sets. Your voice still moves
-  your mouth. Small avatars, such as the Lightling, aren't affected: to get around it, turn face tracking on (or start
-  the script) while you wear a small one, then put on your avatar
-  ([#69](https://github.com/caitlynmeeks/darkride-interface/issues/69)).
 - **The first time a Lightling comes into view after you start Darkride, the view may freeze for a moment** while
   Darkride gets the Lightling's look ready. It happens once per start, and we're working on a fix.
 
