@@ -118,9 +118,10 @@ What doesn't work yet in Darkride 1.1.4.4, and what to do instead. Found somethi
 
 ## VR
 
-- **In VR, you can't open other panels from the screen yet.** The VR screen shows People and Explore. To open the
-  Radio, Settings, Avatar or another panel, use **View** > **Panels** on your computer. The Radio then shows on the
-  right of the screen.
+- **In a headset, the screen can't open other panels yet.** It shows the panels that are already open; tabs along the top
+  switch between them. To open another one (Settings, Avatar or the Radio, for example), choose it in the Darkride window
+  on your computer (**View** > **Panels**). Chat and My Files stay in the window on your computer; they don't appear on the
+  VR screen yet.
 - **In VR, there's no keyboard on the screen yet, and Chat isn't on it.** The VR keyboard appears only when you sign
   in. To search in Explore, click the Darkride window on your computer with the mouse, then type on your computer's
   keyboard. To chat, open **View** > **Panels** > **Chat** on your computer.
