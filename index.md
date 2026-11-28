@@ -17,5 +17,7 @@ Guides for people who build in Darkride.
 
 More guides are on the way: getting started, building a world, and avatars.
 
+[Credits and licences](/credits): the work by others inside Darkride, and its licences.
+
 Something wrong or missing? Every page can be fixed by anyone: see
 [how to suggest a fix](https://github.com/caitlynmeeks/darkride-docs#suggest-a-fix).

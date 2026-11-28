@@ -1,11 +1,11 @@
 ---
 title: Known issues
-description: What doesn't work yet in Darkride 1.1.4.4, and what to do instead.
+description: What doesn't work yet in Darkride 1.1.5, and what to do instead.
 ---
 
 # Known issues
 
-What doesn't work yet in Darkride 1.1.4.4, and what to do instead. Found something that isn't here? Tell us on
+What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something that isn't here? Tell us on
 [Darkride's Discord](https://darkride.ai/discord), or email [support@darkride.ai](mailto:support@darkride.ai).
 
 ## Installing and opening
@@ -40,6 +40,9 @@ What doesn't work yet in Darkride 1.1.4.4, and what to do instead. Found somethi
 
 ## Scripts and building
 
+- **When a world on your own computer first turns you away (full, wrong version, not allowed, timed out) and then lets you
+  in by itself,** its entity scripts that are files on your computer don't run until you reload the world's content or
+  visit it again.
 - **Scripts on your own computer or home network don't load** in 1.1.2 and newer apps, or on any 1.1.2 or newer
   world server, Darkride's included. See
   [What's new in 1.1.2](/releases/1.1.2/#scripts) for where scripts can live.
@@ -81,6 +84,8 @@ What doesn't work yet in Darkride 1.1.4.4, and what to do instead. Found somethi
 
 ## Sound
 
+- **After two short network hiccups close together, other people's voices can go quiet for up to about 20 seconds,**
+  then come back on their own ([#75](https://github.com/caitlynmeeks/darkride-interface/issues/75)).
 - **Windows: while Darkride is open, a Bluetooth headset can sound thin or noisy, in every app.** Darkride keeps the
   headset's microphone on even while you're muted, so Windows keeps the headset in its call mode, which sounds thin
   and can add noise. A fix is on its way. Until then, in Darkride's own **Settings** > **Sound** (not Windows' sound
@@ -116,20 +121,36 @@ What doesn't work yet in Darkride 1.1.4.4, and what to do instead. Found somethi
   the gear (**User Settings**) next to your name at the bottom left, then **Log Out**, then **Sign in with Darkride**.
   Clearing chat.darkride.ai's site data in your browser and reloading also works. A fix is on its way.
 
+## Vulkan
+
+- **With Vulkan on, headsets, snapshots a script takes with a second camera and Take Its Picture aren't available yet,**
+  and shader materials show plain; see [Try Vulkan graphics](/app/vulkan).
+- **With Vulkan on, the picture can pause briefly the first time after you install or update Darkride:** for up to
+  about half a second right after you arrive, and again the first time something new appears. After that it's smooth
+  ([#106](https://github.com/caitlynmeeks/darkride-interface/issues/106)).
+- **With Vulkan on, on Windows, movement can look a little less smooth than with OpenGL on some displays.** To go back,
+  untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
+
 ## VR
 
-- **In a headset, the screen can't open other panels yet.** It shows the panels that are already open; tabs along the top
-  switch between them. To open another one (Settings, Avatar or the Radio, for example), choose it in the Darkride window
-  on your computer (**View** > **Panels**). Chat and My Files stay in the window on your computer; they don't appear on the
-  VR screen yet.
-- **In VR, there's no keyboard on the screen yet, and Chat isn't on it.** The VR keyboard appears only when you sign
-  in. To search in Explore, click the Darkride window on your computer with the mouse, then type on your computer's
-  keyboard. To chat, open **View** > **Panels** > **Chat** on your computer.
+- **In a headset, pressing a text box on a web page in the world brings up the page's own small keyboard,** not the VR
+  screen's. To type with the VR screen's keyboard, bring it up first with the keyboard button, then press the box, and
+  type once the keyboard's line says "Typing in a page in this world". The page's small keyboard may still show.
+- **In a headset, dragging inside a web page with the laser doesn't work yet** (a scroll bar, a slider, selecting
+  text). On the VR screen, scroll with the stick.
+- **In a headset, there's no control yet for driving a vehicle or standing up from its seat.** Use your computer's
+  keyboard, with the Darkride window active: **W A S D** or the arrow keys drive, and **F** stands you up.
+- **In a headset over Link, sound from web pages in worlds and from the Radio can play on your computer's speakers, not
+  in the headset.** Opening the Link menu and coming back may bring it to the headset, or make the headset Windows'
+  default sound device ([#110](https://github.com/caitlynmeeks/darkride-interface/issues/110)).
 - **In VR on Windows, if the headset's link drops, Darkride goes back to your computer's screen.** To use VR again,
   quit and start Darkride again ([#68](https://github.com/caitlynmeeks/darkride-interface/issues/68)).
 
 ## Vehicles
 
+- **A vehicle's extra parts can stay behind when it rides on another vehicle,** such as a kart parked on the
+  airship's deck. For a vehicle of your own, build those parts into the body's model.
+- **In first person on a vehicle's seat, turning the view can turn your avatar's body on the seat.**
 - **Driven vehicles (cars, karts, rovers) can fall through roads and walls made from imported models.** This happens
   when the world's server moves the vehicles: in worlds on Darkride's servers that have vehicles, and on your own world
   server when **Run vehicle physics on the server** is on. A car then collides only with Terrain, Track entities,
@@ -169,6 +190,6 @@ In VR:
 
 - **To hear it in the headset**, make the headset Windows' default sound device. Otherwise it plays through your
   computer's speakers.
-- **Turn the Radio on from your computer** (**View** > **Panels** > **Radio**). It then shows on the right of the VR
-  screen and plays.
+- **Open the Radio from Home** on the VR screen (hold the menu button), or on your computer (**View** > **Panels** >
+  **Radio**).
 - **The Radio's music can stop when you take the headset off or leave VR.** Press **Play** to start it again.
