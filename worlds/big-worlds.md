@@ -23,7 +23,7 @@ Static is for things that never move: their changes are applied late (within a f
 before), never every frame, and a Static entity has no physics and no animation.
 
 - Don't use Static on anything a script moves or changes: it would move late.
-- Boxes, spheres and worn things can't be Static; Darkride treats them as Automatic.
+- Boxes, spheres and items worn by avatars can't be Static; Darkride treats them as Automatic.
 
 ## Rooms and areas: zones that hide what's outside
 
