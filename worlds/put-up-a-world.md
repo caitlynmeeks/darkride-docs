@@ -90,6 +90,9 @@ Click an icon to change the row and everything under it. **Alt-click** (Option-c
 alone. Drag along a column to set every row you pass the same way; the whole drag is one Undo. Locking takes the
 world's **Lock / Unlock** right, which its owner can give; without it, the padlock is dimmed.
 
+For now, don't lock a ride's Track or its cars: it can stop the ride for other visitors (see
+[Known issues](/known-issues#vehicles)).
+
 Come back, change things and save as often as you like.
 
 - **An instance keeps the version it started with.** One that was already open when you saved shows as "An older
