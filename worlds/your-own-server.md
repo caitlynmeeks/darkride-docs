@@ -75,9 +75,9 @@ you log out, and their messages go to the two `.log` files.
    assignment-client.exe -n 6 --max 6 --min-listen-port 40110 -a 127.0.0.1 --server-port 40102
    ```
 
-If Windows SmartScreen stops either program, click **More info**, then **Run anyway**. When Windows Defender
-Firewall asks whether to allow each program, click **Allow** for **Private networks** (your home network).
-Otherwise visitors can't reach the server, even with your router's ports open.
+If Windows SmartScreen stops either program, click **More info**, check that the publisher is **Caitlyn Meeks**, then
+click **Run anyway**. When Windows Defender Firewall asks whether to allow each program, click **Allow** for **Private
+networks** (your home network). Otherwise visitors can't reach the server, even with your router's ports open.
 
 On a rented Windows server, don't click **Allow**. Open only the UDP ports from step 4 in Windows Defender Firewall
 (an inbound rule for UDP 40102 and 40110 to 40115), so the settings page stays reachable only from the server itself.
