@@ -19,8 +19,6 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
   NVIDIA or AMD card from 2010 on, or Intel HD 4400 (2013) or newer.
 - **Fixed in 1.1.5: Darkride for Mac is notarized by Apple.** The first time, macOS asks whether you want to open an
   app downloaded from the internet: click **Open**.
-- **Fixed in 1.1.4.3: on Windows, Darkride no longer closes after your computer wakes from sleep.** In 1.1.4.2 and
-  earlier it may: update, or start it again ([#71](https://github.com/caitlynmeeks/darkride-interface/issues/71)).
 
 ## Arriving in a world
 
