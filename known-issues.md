@@ -10,13 +10,15 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
 
 ## Installing and opening
 
-- **Mac: macOS won't open Darkride the first time.** Darkride isn't notarized yet. Try to open it once, then go to
-  **System Settings** > **Privacy & Security**, click **Open Anyway**, and confirm. On macOS 14 or earlier, you can
-  instead right-click Darkride.app, choose **Open**, then **Open** again.
+- **Windows may say it protected your PC when you open Darkride.** Darkride is signed, but its certificate is new, so
+  Windows SmartScreen may stop it for a while. Click **More info**, check that the publisher is **Caitlyn Meeks**, then
+  click **Run anyway**.
 - **Windows: "Darkride requires OpenGL 4.1 or higher".** This can show even on a recent graphics card. If your
   graphics are recent and Darkride starts anyway, you can ignore the message and tell us. If it doesn't start, install
   your graphics maker's latest driver. Darkride needs a graphics card whose driver offers OpenGL 4.1: roughly any
   NVIDIA or AMD card from 2010 on, or Intel HD 4400 (2013) or newer.
+- **Fixed in 1.1.5: Darkride for Mac is notarized by Apple.** The first time, macOS asks whether you want to open an
+  app downloaded from the internet: click **Open**.
 - **Fixed in 1.1.4.3: on Windows, Darkride no longer closes after your computer wakes from sleep.** In 1.1.4.2 and
   earlier it may: update, or start it again ([#71](https://github.com/caitlynmeeks/darkride-interface/issues/71)).
 
