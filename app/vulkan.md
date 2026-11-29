@@ -70,6 +70,7 @@ can select and copy them, and paste them into a
 - **Frames timed to the display on Windows.** On some displays, movement can look a little less smooth than with
   OpenGL. To go back, untick **Developer > Render > Use Vulkan (experimental)** and restart. The Mac isn't affected.
 - **Mirrors, smoothing of jagged edges (TAA) and soft ambient shadows.**
+- **Terrain textures.** A terrain's ground shows each layer's plain color instead of its textures.
 - **Shader materials in a world** show as plain materials: the surface is drawn, but the shader's own code doesn't run. A
   notice says "Shaders in this world show plain with Vulkan for now."
 - **Shader materials on avatars and models** (the ones named in a model's .fst file, its materialMap) are left out. The
