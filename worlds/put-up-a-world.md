@@ -24,7 +24,11 @@ free, a fresh one starts by itself first; that takes a minute or two. You don't 
 
 1. On [darkride.ai](https://darkride.ai), sign in, open the **Apps** menu and choose **My Worlds**.
 2. Click **Create new world**.
-3. Give it a **Name** (4 to 64 characters), and a **Description** and an image if you like.
+3. Give it a **Name** (4 to 64 characters), and a **Description** and an image if you like. For the image, click
+   **Upload…** to pick a JPEG or PNG from your computer (up to 8 MB), or **Choose from My Files…** to use a JPEG or
+   PNG you've already put there (up to 20 MB). The world's image is public: if you choose a private file, anyone can
+   see that picture on your world, but the file in My Files stays private. Darkride saves a resized copy without the
+   photo's location or camera details.
 4. Under **Start with**, choose how it begins:
    - **Empty**: a floor and a sky.
    - **Darkside**: a copy of Darkside, the lobby world, to change as you like.
