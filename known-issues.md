@@ -150,7 +150,7 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
 
 - **Locking a ride's Track or its cars can stop the ride for other visitors.** It can stay stopped after the world
   restarts. Until it's fixed, leave a ride's Track and its cars unlocked. If a ride has stopped this way, unlock the
-  Track and its cars, then ride it once.
+  Track and its cars.
 - **A vehicle's extra parts can stay behind when it rides on another vehicle,** such as a kart parked on the
   airship's deck. For a vehicle of your own, build those parts into the body's model.
 - **In first person on a vehicle's seat, turning the view can turn your avatar's body on the seat.**
