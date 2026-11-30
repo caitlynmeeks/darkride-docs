@@ -61,8 +61,10 @@ can select and copy them, and paste them into a
 - **Headsets.** With Vulkan on, Darkride starts on the desktop, and the **Display** menu shows your headset dimmed, for
   example "OpenXR (not with Vulkan yet)". To use your headset, untick **Use Vulkan (experimental)** and restart Darkride.
   Your headset settings are kept.
-- **Snapshots a script takes with a second camera,** 360 snapshots among them. Darkride tells you when a script tries
-  one. An ordinary snapshot works. To take one, untick **Use Vulkan (experimental)** and restart Darkride.
+- **360 snapshots, and other snapshots a script takes with a second camera.** A 360 snapshot
+  (`Window.takeSecondaryCamera360Snapshot`, for example for an environment map) saves no picture: Darkride says so in a
+  message, and the script's `Window.snapshot360Taken` gets an empty path. To take one, untick **Use Vulkan
+  (experimental)** and restart Darkride. An ordinary snapshot works with Vulkan on.
 - **Take Its Picture** and **Take Another** in the Avatar panel: they say "Not available with Vulkan yet". Use **Choose a
   Picture…** to pick one from your computer. Avatars you wear don't get their automatic picture while Vulkan is on.
 - **A web page in the world (a Web entity) that can't start with Vulkan** shows a plain card in its place, titled "Vulkan couldn't show this page", with the line "To see it,

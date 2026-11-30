@@ -129,6 +129,9 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
 
 - **With Vulkan on, headsets, snapshots a script takes with a second camera and Take Its Picture aren't available yet,**
   and shader materials and terrain textures show plain; see [Try Vulkan graphics](/app/vulkan).
+- **With Vulkan on, a 360 snapshot saves no picture:** when a script calls `Window.takeSecondaryCamera360Snapshot` (for
+  example, for an environment map), Darkride says so in a message instead. To take one, untick **Developer > Render >
+  Use Vulkan (experimental)**, restart Darkride and run the script; then tick it again and restart.
 - **With Vulkan on, the picture can pause briefly the first time after you install or update Darkride:** for up to
   about half a second right after you arrive, and again the first time something new appears. After that it's smooth
   ([#106](https://github.com/caitlynmeeks/darkride-interface/issues/106)).
