@@ -73,6 +73,8 @@ can select and copy them, and paste them into a
   OpenGL. To go back, untick **Developer > Render > Use Vulkan (experimental)** and restart. The Mac isn't affected.
 - **Mirrors, smoothing of jagged edges (TAA) and soft ambient shadows.**
 - **Terrain textures.** A terrain's ground shows each layer's plain color instead of its textures.
+- **A zone's Probe Volume** (its baked light for avatars and things that move). They look darker in the shade than
+  they should; the sun and lamps still light them.
 - **Shader materials in a world** show as plain materials: the surface is drawn, but the shader's own code doesn't run. A
   notice says "Shaders in this world show plain with Vulkan for now."
 - **Shader materials on avatars and models** (the ones named in a model's .fst file, its materialMap) are left out. The

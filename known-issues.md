@@ -132,6 +132,9 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
 - **With Vulkan on, a 360 snapshot saves no picture:** when a script calls `Window.takeSecondaryCamera360Snapshot` (for
   example, for an environment map), Darkride says so in a message instead. To take one, untick **Developer > Render >
   Use Vulkan (experimental)**, restart Darkride and run the script; then tick it again and restart.
+- **With Vulkan on, a zone's Probe Volume isn't drawn yet,** so avatars and things that move in that zone don't get its
+  baked light, and look darker in the shade than they should (the sun and lamps still light them). With Vulkan off it
+  looks right: untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
 - **With Vulkan on, the picture can pause briefly the first time after you install or update Darkride:** for up to
   about half a second right after you arrive, and again the first time something new appears. After that it's smooth
   ([#106](https://github.com/caitlynmeeks/darkride-interface/issues/106)).
