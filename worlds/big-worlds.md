@@ -5,7 +5,7 @@ description: Help a big, busy world draw and load quickly with impostor cards, S
 
 # Keep a big world fast
 
-A big world with lots of detail can be slow to load and slow to draw. Three things help, and you can use any of them
+A big world with lots of detail can be slow to load and slow to draw. These things help, and you can use any of them
 on their own.
 
 ## Far-away things: impostor cards
@@ -58,6 +58,12 @@ doesn't ask for anything outside it, so it doesn't spend download time or memory
 - When they step out, the rest comes in within a few seconds.
 - Arriving into a world loads it as the world's own setting says (whole world first, or as you go); Don't Load
   narrows what comes after you've arrived.
+
+## Things that move: keep their parts few
+
+A vehicle or a moving platform carries everything attached to it (its children in the **Entities** list) each time it
+moves. Keep a moving thing under about 100 parts in all, counting parts attached to its parts. For more detail, build
+it into the body's model instead of adding separate parts.
 
 ## Limits
 
