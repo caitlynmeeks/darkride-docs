@@ -69,6 +69,11 @@ A part that a script moves, or attaches to something else, carries its own parts
 the script. Keep those under about 25 in all, counting parts attached to its parts: with more, that app's picture can
 stutter each time the script moves it. A kart or an ordinary build is well within these numbers.
 
+For a platform people ride, tick **Reference Frame** in its **Moving Frame** section: that's what carries the people
+standing on it. For a smooth ride, put the platform on a **Track** rather than moving it with a script that keeps
+changing its position: a script's moves reach riders as small jumps. To start one, select your Track, then click
+**Create** and choose **Track Car**: it rides that Track with **Reference Frame** already ticked.
+
 ## Limits
 
 - A culling zone hides by its box, whatever its **Shape** (sphere, cylinder or compound), though you enter and leave
