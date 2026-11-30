@@ -61,9 +61,13 @@ doesn't ask for anything outside it, so it doesn't spend download time or memory
 
 ## Things that move: keep their parts few
 
-A vehicle or a moving platform carries everything attached to it (its children in the **Entities** list) each time it
-moves. Keep a moving thing under about 100 parts in all, counting parts attached to its parts. For more detail, build
-it into the body's model instead of adding separate parts.
+A vehicle, or a platform that moves on its own, carries everything attached to it (its children in the **Entities**
+list) each time it moves. Keep it under about 100 parts in all, counting parts attached to its parts. For more detail,
+build it into the body's model instead of adding separate parts.
+
+A part that a script moves, or attaches to something else, carries its own parts the same way, in the app that runs
+the script. Keep those under about 25 in all, counting parts attached to its parts: with more, that app's picture can
+stutter each time the script moves it. A kart or an ordinary build is well within these numbers.
 
 ## Limits
 
