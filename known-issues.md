@@ -48,6 +48,10 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
   [What's new in 1.1.2](/releases/1.1.2/#scripts) for where scripts can live.
 - **`location = "hifi://…"` (or `Window.location = …`) does nothing.** Use
   `location.handleLookupString("hifi://…")` instead.
+- **In a world opened from a world file on your computer, every entity gets a new ID each time the world loads.** A
+  script that names another entity by the ID written in the file finds nothing, and there's no error. A world on a
+  world server keeps its IDs. Find the entity by its name instead (`Entities.findEntitiesByName(…)`), or keep the ID
+  that `Entities.addEntity(…)` gives you.
 - **Two scripts that `require` the same remote file at the same moment:** the second can get an empty module, with no
   error. Give each its own address (add `?a=1`, `?b=1`), or require the file in one place.
 - **Keep userData, and a Material's materialData, under 1,200 bytes.** A longer value isn't saved: a new entity or
