@@ -34,6 +34,7 @@ export default defineConfig({
             { text: 'Put up a world', link: '/worlds/put-up-a-world' },
             { text: 'Run your own world server', link: '/worlds/your-own-server' },
             { text: 'Keep a big world fast', link: '/worlds/big-worlds' },
+            { text: 'Make a model drivable', link: '/worlds/drivable-models' },
           ],
         },
         {
