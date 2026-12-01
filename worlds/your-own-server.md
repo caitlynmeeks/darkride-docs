@@ -99,7 +99,7 @@ On a rented Windows server, don't click **Allow**. Open only the UDP ports from 
 4. Back on the settings page, paste your world's **access token** and confirm.
 5. Click **Choose from my worlds**, pick your world, click **Use this world**, then **Save**.
 
-The settings page says **Connected: your world can be listed in Places and visitors can find it**.
+The settings page says **Connected: your world can be listed in Explore and visitors can find it**.
 
 **Vehicles?** If your world has vehicles (trains on tracks, cars, airships), open **Vehicle physics** on the
 settings page, tick **Run vehicle physics on the server**, and save; your world server restarts by itself. The
