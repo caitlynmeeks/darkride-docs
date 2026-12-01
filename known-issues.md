@@ -68,6 +68,8 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
   Add the items one at a time instead: in an app script, `Entities.addEntity(properties, "avatar")` for each one. In
   a bot script, add the items one at a time too; write to [support@darkride.ai](mailto:support@darkride.ai) and we'll
   send you the call. Reading them with `getAvatarEntityData` works. We're fixing it.
+- **After you resize something with the scale handles in Build mode, you can fall through it,** even though it should
+  be solid. Leave the world and come back (or restart Darkride), and it's solid again. We're fixing it.
 
 ## Frame rate
 
