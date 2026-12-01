@@ -142,6 +142,9 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
   ([#106](https://github.com/caitlynmeeks/darkride-interface/issues/106)).
 - **With Vulkan on, on Windows, movement can look a little less smooth than with OpenGL on some displays.** To go back,
   untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
+- **With Vulkan on, a web page in the world can look jagged, washed out or uneven from far away or at a steep angle,**
+  and its small text is harder to read than with OpenGL. Up close it looks better. To read it more easily, move
+  closer, or untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
 
 ## VR
 
