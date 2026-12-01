@@ -5,7 +5,7 @@ description: "The Toolbars API provides facilities to work with the system or ot
 
 # Toolbars
 
-<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts, entity scripts, avatar scripts.</div>
+<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts. A world's entity scripts can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>The <code>Toolbars</code> API provides facilities to work with the system or other toolbar.</p>
  <p>See also the <a href="Tablet"><code>Tablet</code></a> API for use of the system tablet and toolbar in desktop and HMD modes.</p></div>

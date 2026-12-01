@@ -5,7 +5,7 @@ description: "The Keyboard API provides facilities to use an in-world, virtual k
 
 # Keyboard
 
-<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts, entity scripts, avatar scripts.</div>
+<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts. A world's entity scripts can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>The <code>Keyboard</code> API provides facilities to use an in-world, virtual keyboard. When enabled, this keyboard is displayed instead of the 2D keyboard that raises at the bottom of the tablet or Web entities when a text input field has focus and you're in HMD mode.</p></div>
 

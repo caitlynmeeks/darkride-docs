@@ -5,7 +5,7 @@ description: "A OverlayWebWindow displays an HTML window inside Darkride."
 
 # OverlayWebWindow
 
-<div class="api-kind" v-pre><strong>Class.</strong> Can be used in: client scripts, entity scripts, avatar scripts.</div>
+<div class="api-kind" v-pre><strong>Class.</strong> Can be used in: client scripts. A world's entity scripts can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>A <code>OverlayWebWindow</code> displays an HTML window inside Darkride.</p>
  <p>Create using <code>new OverlayWebWindow(...)</code>.</p></div>

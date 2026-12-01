@@ -5,7 +5,7 @@ description: "The ScriptDiscoveryService API provides facilities to work with cl
 
 # ScriptDiscoveryService
 
-<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts, avatar scripts, entity scripts.</div>
+<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts. A world's entity scripts can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>The <code>ScriptDiscoveryService</code> API provides facilities to work with client scripts.</p></div>
 

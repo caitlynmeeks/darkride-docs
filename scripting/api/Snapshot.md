@@ -5,7 +5,7 @@ description: "The Snapshot API provides access to the path that snapshots are sa
 
 # Snapshot
 
-<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts, entity scripts, avatar scripts.</div>
+<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts. A world's entity scripts can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>The <code>Snapshot</code> API provides access to the path that snapshots are saved to. This path is that provided in Settings &gt; General &gt; Snapshots. Snapshots may be taken using <code>Window</code> API functions such as <a href="Window#takeSnapshot"><code>Window.takeSnapshot</code></a>. A snapshot taken with the default name, as Snap takes them, goes to the user's files (My Files), in their Snapshots folder, when someone is signed in; it is saved to this path when no one is signed in or the upload fails.</p></div>
 

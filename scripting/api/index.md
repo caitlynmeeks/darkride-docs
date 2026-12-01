@@ -43,7 +43,7 @@ The engine's own notes call client scripts "Interface scripts", entity scripts "
 "assignment client scripts".
 
 Since 1.1.2, a world's entity scripts (its scripts on visitors' computers) can use only the parts of the API a world
-needs; your own client scripts can use everything. The pages don't show this yet.
+needs; your own client scripts can use everything. A page a world's entity scripts can't use says so at the top.
 
 ## Most used
 

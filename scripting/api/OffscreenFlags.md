@@ -5,7 +5,7 @@ description: "The OffscreenFlags API enables gamepad joystick navigation of UI."
 
 # OffscreenFlags
 
-<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts, entity scripts, avatar scripts.</div>
+<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts. A world's entity scripts can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>The <code>OffscreenFlags</code> API enables gamepad joystick navigation of UI.</p>
  <p><em>This API currently has no effect and is not used.</em></p></div>

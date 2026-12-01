@@ -5,7 +5,7 @@ description: "The window's panels, by name: Darkride's QML panels and chat."
 
 # Panels
 
-<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts, entity scripts, avatar scripts.</div>
+<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts. A world's entity scripts can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>The window's panels, by name: Darkride's QML panels and chat. On the desktop each can float, dock beside the 3D view or be tabbed with another panel.</p></div>
 

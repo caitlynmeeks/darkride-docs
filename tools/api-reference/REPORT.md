@@ -3,6 +3,10 @@
 2445 notes; 110 pages; 82 namespaces, 26 classes, 1659 functions, 518 signals, 307 types; 1 repeated notes kept once.
 Left out as not in this version: Midi. Types on a page of their own: Entities. "domain" read as "world" in prose: 271 times; "Interface" as Darkride or a client script: 270 times.
 
+## Pages marked: a world's entity scripts can't use them (ALLOWED_GLOBALS in ScriptApiPolicy.cpp)
+
+AvatarBookmarks, LODManager, LocationBookmarks, Friends, AccountServices, Account, GlobalServices, Clipboard, Desktop, DialogsManager, DiskCache, Keyboard, Menu, Performance, Render, AvatarInputs, Panels, Snapshot, Reticle, Resources, File, Recording, Scene, ScriptDiscoveryService, Users, Paths, ResourceRequestObserver, Workload, OffscreenFlags, OverlayWebWindow, OverlayWindow, Toolbars
+
 ## Old names changed on the pages (to fix in the engine notes)
 
 - 2 x `/"Tivoli (build date|version): "/g`

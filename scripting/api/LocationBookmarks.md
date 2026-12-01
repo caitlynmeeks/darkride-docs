@@ -5,7 +5,7 @@ description: "The LocationBookmarks API provides facilities for working with loc
 
 # LocationBookmarks
 
-<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: entity scripts, client scripts, avatar scripts.</div>
+<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts. A world's entity scripts can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>The <code>LocationBookmarks</code> API provides facilities for working with location bookmarks. A location bookmark associates a name with a metaverse address.</p></div>
 

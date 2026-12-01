@@ -5,7 +5,7 @@ description: "The Users API provides features to regulate your interaction with 
 
 # Users
 
-<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts, entity scripts, avatar scripts, agents.</div>
+<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts, agents. A world's entity scripts can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>The <code>Users</code> API provides features to regulate your interaction with other users.</p></div>
 

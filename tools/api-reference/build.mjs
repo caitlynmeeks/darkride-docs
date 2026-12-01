@@ -43,6 +43,34 @@ const scriptTypes = {
 // documented, but not there in this version: left out (scripting, 11-01: Midi isn't registered in 1.1.2)
 const notAvailable = ['Midi']
 
+// The globals a world's entity scripts get: the engine's own list (ALLOWED_GLOBALS in ScriptApiPolicy.cpp, since
+// 1.1.2). A global not on it is a stand-in that refuses every call in a world's entity script, so its page doesn't
+// list entity scripts, and says so in one line (globals only, no reasons, no method-level marks).
+// Classes are globals only where the engine registers a constructor; the other class pages are left as they are.
+const worldConstructors = ['OverlayWindow', 'OverlayWebWindow', 'QmlFragment']
+const worldLine = "A world's entity scripts can't use this; your own client scripts can."
+function readWorldGlobals(engine) {
+  const file = path.join(engine, 'libraries', 'script-engine', 'src', 'ScriptApiPolicy.cpp')
+  if (!fs.existsSync(file)) return null
+  const m = fs.readFileSync(file, 'utf8').match(/ALLOWED_GLOBALS\s*\{([\s\S]*?)\n\};/)
+  if (!m) throw new Error(`no ALLOWED_GLOBALS list in ${file}`)
+  const names = [...m[1].replace(/\/\/.*$/gm, '').matchAll(/"([^"]+)"/g)].map((x) => x[1])
+  if (names.length < 10) throw new Error(`ALLOWED_GLOBALS in ${file} looks wrong (${names.length} names)`)
+  // plain values (registerGlobalValue: PickType, DriveKeys, TREE_SCALE) reach every script without the list's check
+  const values = execFileSync('grep', ['-rhoE', 'registerGlobalValue\\("[A-Za-z_]+"',
+    path.join(engine, 'interface', 'src'), path.join(engine, 'libraries')], { encoding: 'utf8' })
+  for (const v of values.matchAll(/"([A-Za-z_]+)"/g)) names.push(v[1])
+  return new Set(names)
+}
+const worldGlobals = readWorldGlobals(path.resolve(args.engine))
+const worldCant = (page) => {
+  const d = page.doclet
+  if (!worldGlobals || !(d.scriptTypes || []).includes('clientEntity')) return false
+  const isGlobal = d.kind === 'class' ? worldConstructors.includes(page.title) : !page.title.includes('.')
+  return isGlobal && !worldGlobals.has(page.title)
+}
+const worldMarked = []
+
 // Test: only the engine's own test functions (the ones it had before Darkride's team began, 2020) are shown. Every
 // other Test function is one of the team's test hooks, which drive the app's own panels for the team's checks and do
 // nothing for a builder (scripting, 11-11): left out, and each one listed in the report, so a new hook is held back
@@ -501,9 +529,12 @@ function renderPage(page) {
     out += 'Types used across the API, and the few functions that belong to no namespace.\n\n'
   } else {
     const kind = d.kind === 'class' ? 'Class' : 'Namespace'
-    const where = (d.scriptTypes || []).map((t) => scriptTypes[t])
+    const cant = worldCant(page)
+    if (cant && !worldMarked.includes(page.title)) worldMarked.push(page.title)
+    const where = (d.scriptTypes || []).filter((t) => !(cant && (t === 'clientEntity' || t === 'avatar')))
+      .map((t) => scriptTypes[t])
     out += block('api-kind', `<strong>${kind}.</strong>` +
-      (where.length ? ` Can be used in: ${where.join(', ')}.` : ''))
+      (where.length ? ` Can be used in: ${where.join(', ')}.` : '') + (cant ? ` ${worldLine}` : ''))
     out += '\n' + block('api-text', textHtml(d.description, page))
     if (d.kind === 'class' && !d.hideconstructor) {
       const params = (d.params || []).filter((p) => !p.name?.includes('.'))
@@ -593,7 +624,7 @@ The engine's own notes call client scripts "Interface scripts", entity scripts "
 "assignment client scripts".
 
 Since 1.1.2, a world's entity scripts (its scripts on visitors' computers) can use only the parts of the API a world
-needs; your own client scripts can use everything. The pages don't show this yet.
+needs; your own client scripts can use everything. A page a world's entity scripts can't use says so at the top.
 
 ## Most used
 
@@ -657,6 +688,9 @@ const lines = [
   `Left out as not in this version: ${notAvailable.join(', ')}. Types on a page of their own: ` +
     `${pageList.filter((p) => p.split).map((p) => p.title).join(', ') || 'none'}. "domain" read as "world" in prose: ` +
     `${report.worlds} times; "Interface" as Darkride or a client script: ${report.interfaceWord} times.`,
+  '',
+  '## Pages marked: a world\'s entity scripts can\'t use them (ALLOWED_GLOBALS in ScriptApiPolicy.cpp)', '',
+  worldGlobals ? (worldMarked.join(', ') || 'none') : 'no list in this engine (before 1.1.2): nothing marked',
   '',
   '## Old names changed on the pages (to fix in the engine notes)', '',
   ...[...report.fixes].map(([k, v]) => `- ${v} x \`${k}\``),

@@ -5,7 +5,7 @@ description: "The Recording API makes and plays back recordings of voice and ava
 
 # Recording
 
-<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts, entity scripts, avatar scripts, agents.</div>
+<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts, agents. A world's entity scripts can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>The <code>Recording</code> API makes and plays back recordings of voice and avatar movements. Playback may be done on a user's avatar or an assignment client agent (see the <a href="Agent"><code>Agent</code></a> API).</p></div>
 

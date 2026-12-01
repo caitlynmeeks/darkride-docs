@@ -5,7 +5,7 @@ description: "Your Darkride friends: the requests waiting for you, who sees you'
 
 # Friends
 
-<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts, entity scripts, avatar scripts.</div>
+<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts. A world's entity scripts can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>Your Darkride friends: the requests waiting for you, who sees you're online and where, and direct messages.</p></div>
 

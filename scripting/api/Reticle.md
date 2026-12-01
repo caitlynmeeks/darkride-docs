@@ -5,7 +5,7 @@ description: "The Reticle API provides access to the mouse cursor."
 
 # Reticle
 
-<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts, entity scripts, avatar scripts.</div>
+<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts. A world's entity scripts can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>The <code>Reticle</code> API provides access to the mouse cursor. The cursor may be an arrow or a reticle circle, depending on Darkride settings. The mouse cursor is visible in HMD mode if controllers aren't being used.</p></div>
 
