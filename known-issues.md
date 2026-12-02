@@ -205,6 +205,10 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
   stays smooth. We're tuning it.
 - **On a moving vehicle (the monorail, a car, a moving platform), its railings and things you carry can flick back
   slightly for a moment now and then.** The vehicle itself stays smooth. We're fixing it.
+- **On the monorail or in a car, kart or rover, the ride can jump forward or back for a moment when your
+  connection's ping changes,** and once more about half a minute after it settles. Only you see the jump; if you're
+  driving, steering can also feel rougher while it lasts. A steadier connection (wired, or strong Wi-Fi rather than
+  mobile data) avoids it. We're fixing it ([#73](https://github.com/caitlynmeeks/darkride-interface/issues/73)).
 - **A monorail car, or anything else that rides a Track, can stop far away and never arrive for you.** It can happen
   while you stay in one place and it goes a long way round behind you. The car itself keeps running, and people
   riding it aren't affected. To get it back, leave the world and come back, or restart Darkride. A fix is planned.
