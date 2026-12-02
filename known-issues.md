@@ -36,6 +36,10 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
   mode** was on). Wait for it to close, and don't cancel one Hop and then Hop into another world.
 - **On busy nights, Hop can land on a full instance and be turned away.** Click **More ⌄** on the world's card and
   open a **New instance** instead.
+- **Explore says a Private instance is for "only you", but it isn't.** Private only leaves the instance out of
+  Explore's lists; anyone who may come into the world can still join it. The same goes for a Friends instance. To keep
+  everyone else out, the world itself must be set to **My friends** or **Only me and admins**; for a world of your
+  own, see [Choose who can come in](/worlds/put-up-a-world#_6-choose-who-can-come-in). We're fixing it.
 - **In VR, a heavy world can stutter while it loads.** Look at the loading screen and wait for it to finish.
 
 ## Scripts and building
