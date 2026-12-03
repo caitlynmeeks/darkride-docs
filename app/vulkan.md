@@ -86,6 +86,8 @@ can select and copy them, and paste them into a
   yet: every texture is kept at full size. A world with very many large textures can use more graphics memory than
   you set; on a graphics card with little memory, some surfaces could lose their textures or the picture could stop.
   For such a world, untick **Use Vulkan (experimental)** and restart Darkride.
+- **Waiting for textures.** The loading screen can lift before all of a world's textures have loaded, so some surfaces
+  may look plain or blurry at first, then fill in by themselves.
 
 With Vulkan off, all of these work as usual.
 
