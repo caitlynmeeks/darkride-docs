@@ -198,6 +198,9 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
   stays smooth. We're tuning it.
 - **On a moving vehicle (the monorail, a car, a moving platform), its railings and things you carry can flick back
   slightly for a moment now and then.** The vehicle itself stays smooth. We're fixing it.
+- **A monorail car, or anything else that rides a Track, can stop far away and never arrive for you.** It can happen
+  while you stay in one place and it goes a long way round behind you. The car itself keeps running, and people
+  riding it aren't affected. To get it back, leave the world and come back, or restart Darkride. A fix is planned.
 - **On a Mac, undocking a panel while you ride freezes the view for about a quarter of a second.** Undock panels
   before you get on; docking them back while you ride is fine.
 
