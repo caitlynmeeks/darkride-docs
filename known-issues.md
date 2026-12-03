@@ -1,11 +1,11 @@
 ---
 title: Known issues
-description: What doesn't work yet in Darkride 1.1.5, and what to do instead.
+description: What doesn't work yet in Darkride 1.1.5.1, and what to do instead.
 ---
 
 # Known issues
 
-What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something that isn't here? Tell us on
+What doesn't work yet in Darkride 1.1.5.1, and what to do instead. Found something that isn't here? Tell us on
 [Darkride's Discord](https://darkride.ai/discord), or email [support@darkride.ai](mailto:support@darkride.ai).
 
 ## Installing and opening
@@ -72,8 +72,6 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
   Add the items one at a time instead: in an app script, `Entities.addEntity(properties, "avatar")` for each one. In
   a bot script, add the items one at a time too; write to [support@darkride.ai](mailto:support@darkride.ai) and we'll
   send you the call. Reading them with `getAvatarEntityData` works. We're fixing it.
-- **After you resize something with the scale handles in Build mode, you can fall through it,** even though it should
-  be solid. Leave the world and come back (or restart Darkride), and it's solid again. We're fixing it.
 
 ## Frame rate
 
@@ -94,8 +92,6 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
 
 ## Sound
 
-- **After two short network hiccups close together, other people's voices can go quiet for up to about 20 seconds,**
-  then come back on their own ([#75](https://github.com/caitlynmeeks/darkride-interface/issues/75)).
 - **Windows: while Darkride is open, a Bluetooth headset can sound thin or noisy, in every app.** Darkride keeps the
   headset's microphone on even while you're muted, so Windows keeps the headset in its call mode, which sounds thin
   and can add noise. A fix is on its way. Until then, in Darkride's own **Settings** > **Sound** (not Windows' sound
@@ -134,7 +130,7 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
 ## Vulkan
 
 - **With Vulkan on, headsets, snapshots a script takes with a second camera and Take Its Picture aren't available yet,**
-  and shader materials and terrain textures show plain; see [Try Vulkan graphics](/app/vulkan).
+  and shader materials show plain; see [Try Vulkan graphics](/app/vulkan).
 - **With Vulkan on, a 360 snapshot saves no picture:** when a script calls `Window.takeSecondaryCamera360Snapshot` (for
   example, for an environment map), Darkride says so in a message instead. To take one, untick **Developer > Render >
   Use Vulkan (experimental)**, restart Darkride and run the script; then tick it again and restart.
@@ -146,9 +142,6 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
   ([#106](https://github.com/caitlynmeeks/darkride-interface/issues/106)).
 - **With Vulkan on, on Windows, movement can look a little less smooth than with OpenGL on some displays.** To go back,
   untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
-- **With Vulkan on, a web page in the world can look jagged, washed out or uneven from far away or at a steep angle,**
-  and its small text is harder to read than with OpenGL. Up close it looks better. To read it more easily, move
-  closer, or untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
 - **With Vulkan on, Darkride doesn't limit texture memory yet, and the loading screen doesn't wait for every texture.**
   **Settings > Displays > Quality > Texture memory** and the presets' texture limits don't apply: every texture is
   kept at full size. In a world with very many large textures, Darkride can then use more graphics memory than you
@@ -174,9 +167,10 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
 
 ## Vehicles
 
-- **Locking a ride's Track or its cars can stop the ride for other visitors.** It can stay stopped after the world
-  restarts. Until it's fixed, leave a ride's Track and its cars unlocked. If a ride has stopped this way, unlock the
-  Track and its cars.
+- **On a world server older than 1.1.5.1, locking a ride's Track or its cars can stop the ride for other visitors.**
+  This includes worlds hosted by Darkride until their servers are updated. It can stay stopped after the world
+  restarts. On such a server, leave a ride's Track and its cars unlocked. If a ride has stopped this way, unlock the
+  Track and its cars. If you run your own world server, update both the server and the app to 1.1.5.1.
 - **A vehicle's extra parts can stay behind when it rides on another vehicle,** such as a kart parked on the
   airship's deck. For a vehicle of your own, build those parts into the body's model.
 - **In first person on a vehicle's seat, turning the view can turn your avatar's body on the seat.**

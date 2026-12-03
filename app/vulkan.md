@@ -71,10 +71,7 @@ can select and copy them, and paste them into a
   untick Developer > Render > Use Vulkan (experimental) and restart Darkride." Everything else carries on.
 - **Frames timed to the display on Windows.** On some displays, movement can look a little less smooth than with
   OpenGL. To go back, untick **Developer > Render > Use Vulkan (experimental)** and restart. The Mac isn't affected.
-- **Web pages in the world, seen from far away.** From far away or at a steep angle, a web page in the world can look
-  jagged, washed out or uneven, and its small text harder to read than with OpenGL. Up close it looks better.
 - **Mirrors, smoothing of jagged edges (TAA) and soft ambient shadows.**
-- **Terrain textures.** A terrain's ground shows each layer's plain color instead of its textures.
 - **A zone's Probe Volume** (its baked light for avatars and things that move). They look darker in the shade than
   they should; the sun and lamps still light them.
 - **Shader materials in a world** show as plain materials: the surface is drawn, but the shader's own code doesn't run. A
