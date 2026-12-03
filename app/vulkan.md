@@ -82,6 +82,10 @@ can select and copy them, and paste them into a
 - **Shader materials on avatars and models** (the ones named in a model's .fst file, its materialMap) are left out. The
   model shows its own materials there instead: their colors, textures and glow. The default avatar, the Lightling, keeps
   its shader effects. Give your model's own materials a look you're happy with, so it looks right either way.
+- **Texture memory.** **Settings > Displays > Quality > Texture memory** and the presets' texture limits don't apply
+  yet: every texture is kept at full size. A world with very many large textures can use more graphics memory than
+  you set; on a graphics card with little memory, some surfaces could lose their textures or the picture could stop.
+  For such a world, untick **Use Vulkan (experimental)** and restart Darkride.
 
 With Vulkan off, all of these work as usual.
 

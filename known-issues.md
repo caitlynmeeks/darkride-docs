@@ -149,6 +149,10 @@ What doesn't work yet in Darkride 1.1.5, and what to do instead. Found something
 - **With Vulkan on, a web page in the world can look jagged, washed out or uneven from far away or at a steep angle,**
   and its small text is harder to read than with OpenGL. Up close it looks better. To read it more easily, move
   closer, or untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
+- **With Vulkan on, Settings > Displays > Quality > Texture memory, and the presets' texture limits, don't apply
+  yet:** every texture is kept at full size. In a world with very many large textures, Darkride can then use more
+  graphics memory than you set; on a graphics card with little memory, some surfaces could lose their textures or the
+  picture could stop. In such a world, untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
 
 ## VR
 
