@@ -174,7 +174,7 @@ What doesn't work yet in Darkride 1.1.5.2, and what to do instead. Found somethi
 - **On a world server older than 1.1.5.1, locking a ride's Track or its cars can stop the ride for other visitors.**
   This includes worlds hosted by Darkride until their servers are updated. It can stay stopped after the world
   restarts. On such a server, leave a ride's Track and its cars unlocked. If a ride has stopped this way, unlock the
-  Track and its cars. If you run your own world server, update both the server and the app to 1.1.5.1.
+  Track and its cars. If you run your own world server, update both the server and the app to 1.1.5.1 or later.
 - **A vehicle's extra parts can stay behind when it rides on another vehicle,** such as a kart parked on the
   airship's deck. For a vehicle of your own, build those parts into the body's model.
 - **In first person on a vehicle's seat, turning the view can turn your avatar's body on the seat.**

@@ -1,6 +1,6 @@
 ---
 title: What's new in 1.1.5.2
-description: Darkride 1.1.5.2 is a small update with fixes for Walk Through Walls and for closing panels from the toolbar.
+description: Darkride 1.1.5.2 brings a safety fix for world servers and fixes for Walk Through Walls and for closing panels from the toolbar.
 ---
 
 # What's new in 1.1.5.2
@@ -12,9 +12,9 @@ page covers what changes for builders and for people who run their own world ser
 **A small update with fixes.** If you have an older version of Darkride, please update to 1.1.5.2. Your settings carry
 over from 1.1.5.1.
 
-Nothing changes for the world server: if you run your own 1.1.5.1 server, you don't need to update it. If your server
-is older, update it to 1.1.5.1: [Run your own world server](/worlds/your-own-server#update-to-a-new-version) has its
-downloads.
+**A safety fix: update your world server.** If you host your own world, update its server to 1.1.5.2:
+[How to update](/worlds/your-own-server#update-to-a-new-version). From 1.1.5.2, the Windows app's zip no longer includes
+the world server: use the Windows world server download.
 
 ## Fixed
 
