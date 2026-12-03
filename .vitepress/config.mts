@@ -54,6 +54,7 @@ export default defineConfig({
           text: 'Releases',
           items: [
             { text: 'All releases', link: '/releases/' },
+            { text: "What's new in 1.1.5.2", link: '/releases/1.1.5.2/' },
             { text: "What's new in 1.1.5.1", link: '/releases/1.1.5.1/' },
             { text: "What's new in 1.1.5", link: '/releases/1.1.5/' },
             { text: "What's new in 1.1.4.4", link: '/releases/1.1.4.4/' },
