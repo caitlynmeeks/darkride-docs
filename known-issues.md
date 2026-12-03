@@ -140,6 +140,10 @@ What doesn't work yet in Darkride 1.1.5.1, and what to do instead. Found somethi
 - **With Vulkan on, the picture can pause briefly the first time after you install or update Darkride:** for up to
   about half a second right after you arrive, and again the first time something new appears. After that it's smooth
   ([#106](https://github.com/caitlynmeeks/darkride-interface/issues/106)).
+- **With Vulkan on, a very large image can make the picture pause for a fraction of a second the first time you see
+  it after it loads,** also while riding. This means a texture several thousand pixels on a side; smaller images pause
+  for less time. OpenGL doesn't pause this way: to avoid it, untick **Developer > Render > Use Vulkan (experimental)**
+  and restart Darkride. A fix is planned ([#116](https://github.com/caitlynmeeks/darkride-interface/issues/116)).
 - **With Vulkan on, on Windows, movement can look a little less smooth than with OpenGL on some displays.** To go back,
   untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
 - **With Vulkan on, Darkride doesn't limit texture memory yet, and the loading screen doesn't wait for every texture.**

@@ -95,6 +95,9 @@ With Vulkan off, all of these work as usual.
   the world ready for your graphics card. And the first time something new appears (an effect, an avatar or a web
   page), the picture can pause again for up to about half a second. A few pauses can come close together, also while
   riding. After that it's smooth: the pauses are gone or too short to notice.
+- **Very large images can pause the picture once.** An image several thousand pixels on a side (a texture) can pause
+  the picture for a fraction of a second the first time you see it after it loads, also while riding. Smaller images
+  pause for less time. A fix is planned.
 - **Colors on a Mac** are true to the standard (color-managed sRGB) with Vulkan on. On a wide-color screen, the world
   looks a little darker than with Vulkan off, your own shaders included; docked panels and menus don't change. If you're judging
   your world's colors, check first whether Vulkan is on. OpenGL gets the same colors in a later version.
