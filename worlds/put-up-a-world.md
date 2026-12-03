@@ -130,7 +130,7 @@ Come back, change things and save as often as you like.
 Everything in your world needs to be online. The easy place for it is **My Files** on darkride.ai:
 
 1. Open **My Files** (in the Apps menu), click **Upload**, and choose your files or drag them into the upload box.
-   Each file can be up to **50 MB**, and you have **1 GB** in all.
+   Each file can be up to **100 MB**, and you have **1 GB** in all.
 2. Right-click a file and, under **Copy stable link**, click **https://**. That link keeps working even if you move
    or rename the file.
 3. In Darkride's Build Mode, paste the link where the model, image or sound goes.
@@ -157,7 +157,7 @@ without it, for everyone, you too. Upload the file to My Files and use its link 
 **Videos on screens.** A web page in your world (a Web entity) plays YouTube videos and WebM files. MP4 files
 (H.264), live streams (HLS), and the Vimeo and Twitch players don't play. Convert an MP4 to WebM, for example with
 [HandBrake](https://handbrake.fr/) (free), then upload the .webm to My Files and use its link. Keep each file under My
-Files' 50 MB. Sound on a web page plays as MP3, Ogg or WAV, not AAC (.m4a).
+Files' 100 MB. Sound on a web page plays as MP3, Ogg or WAV, not AAC (.m4a).
 
 **Web pages in My Files.** A web page (HTML) or SVG picture you upload to My Files runs in a sandbox, for safety,
 wherever it's opened: in a Web entity or in a web browser. It shows and its scripts run, but it can't:
@@ -282,7 +282,7 @@ These are today's settings and may change.
 | Instances opened | six an hour |
 | People in one instance | what you set, up to 200 |
 | Worlds | 100 per account |
-| My Files | 50 MB a file, 1 GB in all |
+| My Files | 100 MB a file, 1 GB in all |
 
 ## If something goes wrong
 
