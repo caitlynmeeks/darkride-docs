@@ -14,8 +14,8 @@ servers. It works on the desktop, not in a headset.
 
 ## What you need
 
-- Darkride 1.1.4 or later, on a Mac with Apple silicon (macOS 13 or later), or on 64-bit Windows 10 (version 1809
-  or later) or Windows 11.
+- Darkride 1.1.4 or later, on a Mac with Apple silicon (macOS 13 or later). Make doesn't work on Windows yet: it
+  can't find Claude Code there (see [Known issues](/known-issues#make)). We're fixing it.
 - Claude Code, and Blender for making models. You install each once (below).
 - To have Make save models and scripts, sign in to Darkride: Make keeps them in your **My Files**.
 - One of these, to pay for Make's work:
@@ -102,7 +102,7 @@ The panel shows **Connected**. To end the connection, choose **Disconnect** from
 - On a Mac, Make keeps the key in your Keychain, on this Mac only (never in iCloud). On Windows it's kept in Credential
   Manager, on this computer only; other programs you run can read a stored key there, which is one more reason to
   give Make a key of its own with a monthly limit. Make never shows the key again. To remove it, click
-  **Forget my key**.
+  **Forget** (beside **Key saved**).
 - A token from a Claude plan (`claude setup-token`) doesn't work here: connect with your Claude plan instead.
 - If you think your key has leaked, delete it in the Console; Make asks for a new one.
 

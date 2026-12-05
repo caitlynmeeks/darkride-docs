@@ -23,3 +23,5 @@ the next time it starts.
 - Typing in a text box is never shown: chat, the sign-in page, a field in a panel, or a web page in a world.
 - Keys you type outside a text box can appear; turn it off before typing a code in the 3D view.
 - It's never in the pictures you take with **Snap**, and it's off in a headset.
+- Some menu shortcuts don't show in full yet: on Windows, **Ctrl + B** (Build mode) shows only **Ctrl**. See
+  [Known issues](/known-issues#show-keys-on-screen).

@@ -10,9 +10,17 @@ What doesn't work yet in Darkride 1.1.5.2, and what to do instead. Found somethi
 
 ## Installing and opening
 
-- **Windows may say it protected your PC when you open Darkride.** Darkride is signed, but its certificate is new, so
-  Windows SmartScreen may stop it for a while. Click **More info**, check that the publisher is **Caitlyn Meeks**, then
-  click **Run anyway**.
+- **Windows: "libcrypto-1_1-x64.dll not found" when you open Darkride.** Darkride for Windows downloads as a zip file
+  (Darkride-1.1.5.2-beta-windows.zip). Windows shows a zip like a folder, but Darkride can't run from inside it.
+  Right-click the zip in your **Downloads** folder and choose **Extract All…**. Then open the **Darkride** folder inside
+  the new folder and double-click **Darkride.exe**
+  ([#120](https://github.com/caitlynmeeks/darkride-interface/issues/120)).
+- **Windows may say it protected your PC when you open Darkride, sometimes every time.** Darkride is signed, but its
+  certificate is new, so Windows SmartScreen may stop it until more people have downloaded it. Click **More info**,
+  check that the publisher is **Caitlyn Meeks**, then click **Run anyway**. If it shows a different publisher or
+  **Unknown publisher**, don't run it. Only do this for Darkride from [darkride.ai/download](https://darkride.ai/download),
+  which downloads it from Darkride's [GitHub releases](https://github.com/caitlynmeeks/darkride-interface/releases)
+  ([#125](https://github.com/caitlynmeeks/darkride-interface/issues/125)).
 - **Windows: "Darkride requires OpenGL 4.1 or higher".** This can show even on a recent graphics card. If your
   graphics are recent and Darkride starts anyway, you can ignore the message and tell us. If it doesn't start, install
   your graphics maker's latest driver. Darkride needs a graphics card whose driver offers OpenGL 4.1: roughly any
@@ -79,8 +87,18 @@ What doesn't work yet in Darkride 1.1.5.2, and what to do instead. Found somethi
   two. It settles at 72 after that. (In heavy worlds, Darkride runs at half a 144 Hz display's rate on purpose, to keep
   the view smooth.)
 
+## Show Keys on Screen
+
+- **Show Keys on Screen can miss a menu shortcut's last key.** For example, on Windows, **Ctrl + B** (Build mode on or
+  off) shows only **Ctrl**, and **Ctrl** can stay on screen after you let go. Other menu shortcuts may do the same.
+  The shortcuts themselves still work ([#123](https://github.com/caitlynmeeks/darkride-interface/issues/123)). See
+  [Show your keys on screen](/app/show-keys).
+
 ## Make
 
+- **On Windows, Make says Claude Code is "Not found", even when it's installed,** so you can't connect Make on
+  Windows yet. Make looks for Claude Code under the name it has on a Mac. We're fixing it
+  ([#122](https://github.com/caitlynmeeks/darkride-interface/issues/122)); until then, Make works on a Mac.
 - **On a few computers, Make can't use Blender.** If Make's Connect step says "Blender isn't available here" even
   though Blender 5.2 or newer is installed, Make couldn't close Blender off on that computer, so it leaves Blender out.
   Everything else in Make works.
