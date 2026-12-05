@@ -108,8 +108,8 @@ Come back, change things and save as often as you like.
   **Instances**. Under **Editors**, click **Add a friend** and pick a friend from the list (type part of their name to
   narrow it). For someone who isn't your friend, type their username and click **Add**. Then click **Save settings**.
   A world can have up to 50 Editors. Editors can always come in, but for now Explore shows them your world only if
-  it's open to **Everyone signed in** (or to **My friends** and they're your friends). Send them your instance's link
-  ([section 7](#_7-invite-your-friends)).
+  it's open to **Everyone signed in** (or to **My friends** and they're your friends). Send them the link to the
+  instance you're in ([section 7](#_7-invite-your-friends)).
 
   <img src="./images/world-editors-picker.png" width="600" alt="A world's Editors: one editor added, and the Add a friend list open with three friends">
 
@@ -247,8 +247,8 @@ A link never lets anyone in whom your world's setting keeps out.
 
 - Your friends sign in to Darkride, open **Explore**, and **Hop** into your world (if it lets them in).
 - When you're in a Public or Friends instance, your friends can **Join** you from their **People** panel.
-- Or send them your instance's link: click **Copy Link** in the **You're in** section. They paste it into Explore's
-  search box and press Return. The link works while that instance is open.
+- Or send them the link to the instance you're in: click **Copy Link** in the **You're in** section. They paste it
+  into Explore's search box and press Return. The link works while that instance is open.
 
 ## 8. Look after your world
 
@@ -278,8 +278,7 @@ These are today's settings and may change.
 
 | | |
 | --- | --- |
-| Instances open at once | one per person (join it, or wait until it closes) |
-| Instances opened | six an hour |
+| New instances you start | six an hour and twenty a day (joining one doesn't count) |
 | People in one instance | what you set, up to 200 |
 | Worlds | 100 per account |
 | My Files | 100 MB a file, 1 GB in all |
@@ -288,10 +287,10 @@ These are today's settings and may change.
 
 | Darkride says | What to do |
 | --- | --- |
-| "Verify your email address to start instances of worlds." or "Sign in again, then try once more." | Your email address may not be confirmed yet. Sign in on darkride.ai: it offers to send you an email with a button that confirms your address. Then sign in again in Darkride and try once more. |
-| "New accounts can join instances but not start them for their first day." | Wait until your account is a day old. |
-| "You already have an instance open." | Join the one you have, or close it (**You're in** section, **Close This Instance…**). |
-| "You've started a lot of instances this hour." | Wait a little, then try again. |
+| "Verify your email address to start new instances." or "Sign in again, then try once more." | Your email address may not be confirmed yet. Sign in on darkride.ai: it offers to send you an email with a button that confirms your address. Then sign in again in Darkride and try once more. |
+| "Your account can start new instances in *N* hours, once it's a day old." | Wait until your account is a day old. Until then, join an instance that's already open. |
+| "You've reached the limit for new instances this hour." or "…today." | Darkride says when you can start another. Until then, join an instance that's already open. |
+| "Darkride is still starting the last instance you asked for. Try again in a moment." | Wait a moment, then try once more. |
 | "Couldn't start a server right now. Try again in a minute." | Our servers are busy. Try again in a few minutes. |
 | "Darkride is full right now. Please try again in a few minutes." | Every spare server is taken. Try again in a few minutes. |
 | "Nobody can open this world right now." | The world's owner has set it to **Nobody (off)**. |

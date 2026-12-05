@@ -36,12 +36,8 @@ What doesn't work yet in Darkride 1.1.5.2, and what to do instead. Found somethi
     example "Your account can start new instances in 5 hours, once it's a day old." This keeps the servers for people
     who've come to stay.
   - **Your email address isn't verified yet.** Verify it to start new instances.
-  - **You already have an instance open,** for example "You already have an instance open in Port Amarelle." Join it,
-    or wait until it closes.
-  - **You've reached the limit for new instances this hour.** Darkride says how long until you can start another.
-- **Hop can say you already have an instance open, with no Join button.** The open instance is in another world, and
-  Darkride says which one. It stays open about 12 minutes after you leave or cancel it (about half an hour if **Edit
-  mode** was on). Wait for it to close, and don't cancel one Hop and then Hop into another world.
+  - **You've reached the limit for new instances, this hour or today.** Darkride says how long until you can start
+    another.
 - **On busy nights, Hop can land on a full instance and be turned away.** Click **More ⌄** on the world's card and
   open a **New instance** instead.
 - **Explore says a Private instance is for "only you", but it isn't.** Private only leaves the instance out of
