@@ -151,19 +151,22 @@ What doesn't work yet in Darkride 1.1.5.2, and what to do instead. Found somethi
 - **With Vulkan on, a zone's Probe Volume isn't drawn yet,** so avatars and things that move in that zone don't get its
   baked light, and look darker in the shade than they should (the sun and lamps still light them). With Vulkan off it
   looks right: untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
-- **With Vulkan on, the picture can pause briefly the first time after you install or update Darkride:** for up to
+- **With Vulkan on, the view can pause briefly the first time after you install or update Darkride:** for up to
   about half a second right after you arrive, and again the first time something new appears. After that it's smooth
   ([#106](https://github.com/caitlynmeeks/darkride-interface/issues/106)).
-- **With Vulkan on, a very large image can make the picture pause for a fraction of a second the first time you see
-  it after it loads,** also while riding. This means a texture several thousand pixels on a side; smaller images pause
-  for less time. OpenGL doesn't pause this way: to avoid it, untick **Developer > Render > Use Vulkan (experimental)**
-  and restart Darkride. A fix is planned ([#116](https://github.com/caitlynmeeks/darkride-interface/issues/116)).
+- **With Vulkan on, in a large, detailed world, the view can pause many times as you pass through places you haven't
+  been since you started Darkride,** also while riding. Each pause is brief: the whole view stops for a moment and goes
+  on, and a vehicle, its riders and the camera stay together. Much of this comes from a large image (texture) being
+  sent to the graphics card in one piece; a fix for that is planned for 1.1.6
+  ([#116](https://github.com/caitlynmeeks/darkride-interface/issues/116)). We're still looking into the rest. OpenGL
+  doesn't pause this way: to avoid it, untick **Developer > Render > Use Vulkan (experimental)** and restart
+  Darkride.
 - **With Vulkan on, on Windows, movement can look a little less smooth than with OpenGL on some displays.** To go back,
   untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
 - **With Vulkan on, Darkride doesn't limit texture memory yet, and the loading screen doesn't wait for every texture.**
   **Settings > Displays > Quality > Texture memory** and the presets' texture limits don't apply: every texture is
   kept at full size. In a world with very many large textures, Darkride can then use more graphics memory than you
-  set; on a graphics card with little memory, some surfaces could lose their textures or the picture could stop. In
+  set; on a graphics card with little memory, some surfaces could lose their textures or the view could stop. In
   such a world, untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride. The loading screen can
   also lift before all of a world's textures have loaded, so some surfaces may look plain or blurry at first, then
   fill in by themselves. With OpenGL, the loading screen waits for them.
