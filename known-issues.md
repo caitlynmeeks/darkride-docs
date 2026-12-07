@@ -151,6 +151,12 @@ What doesn't work yet in Darkride 1.1.5.2, and what to do instead. Found somethi
 - **With Vulkan on, a zone's Probe Volume isn't drawn yet,** so avatars and things that move in that zone don't get its
   baked light, and look darker in the shade than they should (the sun and lamps still light them). With Vulkan off it
   looks right: untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
+- **With Vulkan on, Build mode doesn't draw the outline around what you've selected.** The **Entities** list still
+  shows what's selected, and so do the handles while you move, rotate or scale it. A fix is planned for 1.1.6. To see
+  the outline now, untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
+- **With Vulkan on, the lines Build mode draws to show a zone, a light's range, a particle effect or a selected
+  vehicle's wheels and seats are thinner and paler** than with OpenGL. A fix is planned for 1.1.6. To see them as
+  before, untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
 - **With Vulkan on, the view can pause briefly the first time after you install or update Darkride:** for up to
   about half a second right after you arrive, and again the first time something new appears. After that it's smooth
   ([#106](https://github.com/caitlynmeeks/darkride-interface/issues/106)).
