@@ -9,6 +9,10 @@ Every Darkride version, newest first. Each one's downloads, and all its changes,
 1.1.2 on, a What's new page here covers what changes for builders and for people who run their own world server.
 For what doesn't work yet, see [Known issues](/known-issues).
 
+**Download the latest version from [darkride.ai/download](https://darkride.ai/download):** older versions are missing
+later security fixes. On a Mac, Darkride needs macOS 13 or later: on macOS 12, update your Mac first (System
+Preferences > Software Update), or use another computer.
+
 | Version | What's new | Downloads |
 |---|---|---|
 | 1.1.5.2 | [What's new in 1.1.5.2](/releases/1.1.5.2/) | [GitHub](https://github.com/caitlynmeeks/darkride-interface/releases/tag/v1.1.5.2-beta) |

@@ -10,8 +10,8 @@ page covers what changes for builders and for people who run their own world ser
 [Known issues](/known-issues).
 
 **Darkride 1.1.4 brings Make, a code editor, Local Chat and a new Avatar menu.** It's the same Darkride, rebuilt on
-Qt 6, the newer version of the toolkit it's made with. On a Mac, it needs macOS 13 (Ventura) or newer; on macOS 12,
-keep using [1.1.3.1](https://github.com/caitlynmeeks/darkride-interface/releases/tag/v1.1.3.1-beta).
+Qt 6, the newer version of the toolkit it's made with. On a Mac, it needs macOS 13 (Ventura) or newer: on macOS 12,
+update your Mac first (System Preferences > Software Update).
 
 ## Make
 
