@@ -1,24 +1,25 @@
 ---
 title: Known issues
-description: What doesn't work yet in Darkride 1.1.5.2, and what to do instead.
+description: What doesn't work yet in Darkride 1.1.5.3, and what to do instead.
 ---
 
 # Known issues
 
-What doesn't work yet in Darkride 1.1.5.2, and what to do instead. Found something that isn't here? Tell us on
+What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found something that isn't here? Tell us on
 [Darkride's Discord](https://darkride.ai/discord), or email [support@darkride.ai](mailto:support@darkride.ai).
 
 ## Installing and opening
 
-- **Windows: "libcrypto-1_1-x64.dll not found" when you open Darkride.** Darkride for Windows downloads as a zip file
-  (Darkride-1.1.5.2-beta-windows.zip). Windows shows a zip like a folder, but Darkride can't run from inside it.
-  Right-click the zip in your **Downloads** folder and choose **Extract All…**. Then open the **Darkride** folder inside
-  the new folder and double-click **Darkride.exe**
+- **Windows: the portable copy doesn't open from inside the zip file.** Windows may ask you to extract the files
+  first, or a box may say "libcrypto-1_1-x64.dll not found". From 1.1.5.3, install Darkride with the installer,
+  Darkride-1.1.5.3-win-Setup.exe: see [How Darkride updates itself](/app/updates#windows). If you use the portable copy
+  (the zip file), extract it first: right-click the zip in your **Downloads** folder and choose **Extract All…**, then
+  open the **Darkride** folder inside the new folder and double-click **Darkride.exe**
   ([#120](https://github.com/caitlynmeeks/darkride-interface/issues/120)).
-- **Windows may say it protected your PC when you open Darkride, sometimes every time.** Darkride is signed, but its
-  certificate is new, so Windows SmartScreen may stop it until more people have downloaded it. Click **More info**,
-  check that the publisher is **Caitlyn Meeks**, then click **Run anyway**. If it shows a different publisher or
-  **Unknown publisher**, don't run it. Only do this for Darkride from [darkride.ai/download](https://darkride.ai/download),
+- **Windows may say it protected your PC when you open the installer, or Darkride.exe from the portable copy.**
+  Darkride is signed, but its certificate is new, so Windows SmartScreen may stop it until more people have downloaded it. Click **More info**, check that the
+  publisher is **Caitlyn Meeks**, then click **Run anyway**. If it shows a different publisher or **Unknown
+  publisher**, don't run it. Only do this for Darkride from [darkride.ai/download](https://darkride.ai/download),
   which downloads it from Darkride's [GitHub releases](https://github.com/caitlynmeeks/darkride-interface/releases)
   ([#125](https://github.com/caitlynmeeks/darkride-interface/issues/125)).
 - **Windows: "Darkride requires OpenGL 4.1 or higher".** This can show even on a recent graphics card. If your
@@ -48,6 +49,10 @@ What doesn't work yet in Darkride 1.1.5.2, and what to do instead. Found somethi
 
 ## Scripts and building
 
+- **In Build mode, pressing Delete or Backspace right after you drag a model or image in from My Files can delete
+  the file from My Files instead of the copy in the world.** It can't be brought back, and every world that uses it
+  loses it. After you drop something, click it in the view before you press Delete. If a box says "Every world that
+  uses it will lose it", click **Cancel**. A fix is planned for 1.1.6.
 - **When a world on your own computer first turns you away (full, wrong version, not allowed, timed out) and then lets you
   in by itself,** its entity scripts that are files on your computer don't run until you reload the world's content or
   visit it again.
@@ -76,12 +81,16 @@ What doesn't work yet in Darkride 1.1.5.2, and what to do instead. Found somethi
   Add the items one at a time instead: in an app script, `Entities.addEntity(properties, "avatar")` for each one. In
   a bot script, add the items one at a time too; write to [support@darkride.ai](mailto:support@darkride.ai) and we'll
   send you the call. Reading them with `getAvatarEntityData` works. We're fixing it.
+- **In Build mode, a model you add that takes more than about 5 seconds to load can come in at the wrong size,**
+  stretched or squeezed to fit a 1 m box. Once it shows, select it and set all three **Scale** numbers to 1 in the
+  Inspector (1 is the model's own size). A fix is planned for 1.1.6.
 
 ## Frame rate
 
-- **In Darkside on a 144 Hz display, the frame rate can switch between 144 and 72** a few times in your first minute or
-  two. It settles at 72 after that. (In heavy worlds, Darkride runs at half a 144 Hz display's rate on purpose, to keep
-  the view smooth.)
+- **On a display of 100 Hz or more, such as 120 or 144 Hz, Darkride often runs at half the display's rate** (72 frames
+  a second on a 144 Hz display), especially in Build mode. Anything that changes the size of the view can set it off,
+  such as turning Build mode on or off, or opening or closing a panel docked beside the view, like Chat. Sometimes it
+  starts on its own. It can stay at half rate for a while. A fix is planned. Headsets and 60 or 75 Hz displays aren't affected.
 
 ## Show Keys on Screen
 
@@ -157,6 +166,9 @@ What doesn't work yet in Darkride 1.1.5.2, and what to do instead. Found somethi
 - **With Vulkan on, the lines Build mode draws to show a zone, a light's range, a particle effect or a selected
   vehicle's wheels and seats are thinner and paler** than with OpenGL. A fix is planned for 1.1.6. To see them as
   before, untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
+- **With Vulkan on, Build mode can draw only part of its grid:** you may see just a patch of it, and its blue centre
+  line may be missing. A fix is planned. To see the whole grid, untick **Developer > Render > Use Vulkan
+  (experimental)** and restart Darkride.
 - **With Vulkan on, the view can pause briefly the first time after you install or update Darkride:** for up to
   about half a second right after you arrive, and again the first time something new appears. After that it's smooth
   ([#106](https://github.com/caitlynmeeks/darkride-interface/issues/106)).

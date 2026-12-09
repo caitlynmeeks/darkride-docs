@@ -69,9 +69,9 @@ settings carry over from 1.1.5. If you run your own world server, update it to 1
   visitors. A lock still keeps anyone from editing them. If you run your own world server, update both the server and
   the app. Worlds hosted by Darkride get it when their servers are updated.
 - **Build mode:** after you resize something with the scale handles, you no longer fall through it.
-- **Build mode:** on a slow connection, a model you add now takes its own size once it loads, instead of staying a 1 m
-  box. If its size still doesn't hold, the status bar says so, and its tooltip says how to fix it: select the model and
-  set **Scale** to 1 in the Inspector (1 is the model's own size).
+- **Build mode:** on a slow connection, a model you add is now more likely to take its own size. One that takes more
+  than about 5 seconds to load can still come in at the wrong size, stretched or squeezed to fit a 1 m box: once it
+  shows, select it and set all three **Scale** numbers to 1 in the Inspector (1 is the model's own size).
 - **Build mode:** a model or picture you drag into the world (from **My Files**, your computer or a web page) now lands
   where you let go, instead of off to the right.
 - **Vulkan:** a terrain's ground now shows its layers' textures, instead of each layer's plain color.

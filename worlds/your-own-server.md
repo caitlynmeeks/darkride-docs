@@ -181,7 +181,7 @@ Update your server with each Darkride version that changes it. The newest server
 1.1.5.1's fix for locked rides and 1.1.5's important stability and safety fixes: if you host your own world, update
 your world server as soon as you can. 1.1.4.4, 1.1.4.3, 1.1.4.2,
 1.1.4.1, 1.1.4, 1.1.3.1, 1.1.3 and 1.1.2.1 work together: any of these apps can visit worlds served by any of these
-versions, or by the 1.1.4.5 server. The 1.1.5, 1.1.5.1 and 1.1.5.2 apps and servers use the same network protocol as these.
+versions, or by the 1.1.4.5 server. The 1.1.5, 1.1.5.1 and 1.1.5.2 apps and servers, and the 1.1.5.3 app, use the same network protocol as these.
 Some of 1.1.4's fixes work only once the world's server runs 1.1.4, such as the clicks in voices after someone joins. When a version can't join older servers,
 its release notes say so.
 

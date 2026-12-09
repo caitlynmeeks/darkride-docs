@@ -29,6 +29,14 @@ export default defineConfig({
       '/scripting/api/': apiSidebar,
       '/': [
         {
+          text: 'The app',
+          items: [
+            { text: 'How Darkride updates itself', link: '/app/updates' },
+            { text: 'Try Vulkan graphics', link: '/app/vulkan' },
+            { text: 'Show your keys on screen', link: '/app/show-keys' },
+          ],
+        },
+        {
           text: 'Worlds',
           items: [
             { text: 'Put up a world', link: '/worlds/put-up-a-world' },
@@ -54,6 +62,7 @@ export default defineConfig({
           text: 'Releases',
           items: [
             { text: 'All releases', link: '/releases/' },
+            { text: "What's new in 1.1.5.3", link: '/releases/1.1.5.3/' },
             { text: "What's new in 1.1.5.2", link: '/releases/1.1.5.2/' },
             { text: "What's new in 1.1.5.1", link: '/releases/1.1.5.1/' },
             { text: "What's new in 1.1.5", link: '/releases/1.1.5/' },

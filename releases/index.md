@@ -15,6 +15,7 @@ Preferences > Software Update), or use another computer.
 
 | Version | What's new | Downloads |
 |---|---|---|
+| 1.1.5.3 | [What's new in 1.1.5.3](/releases/1.1.5.3/) | [GitHub](https://github.com/caitlynmeeks/darkride-interface/releases/tag/v1.1.5.3-beta) |
 | 1.1.5.2 | [What's new in 1.1.5.2](/releases/1.1.5.2/) | [GitHub](https://github.com/caitlynmeeks/darkride-interface/releases/tag/v1.1.5.2-beta) |
 | 1.1.5.1 | [What's new in 1.1.5.1](/releases/1.1.5.1/) | [GitHub](https://github.com/caitlynmeeks/darkride-interface/releases/tag/v1.1.5.1-beta) |
 | 1.1.5 | [What's new in 1.1.5](/releases/1.1.5/) | [GitHub](https://github.com/caitlynmeeks/darkride-interface/releases/tag/v1.1.5-beta) |
