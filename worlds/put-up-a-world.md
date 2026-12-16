@@ -187,6 +187,12 @@ high scores, say), put it on your own website and use that address in your Web e
 - **Move:** drag a file or folder onto another folder: in the tree, on the right, or in the path at the top. Drop
   it on **My Files** to move it to the top. Its stable link keeps working. If that folder already has something with
   the same name, nothing is replaced: rename one of them first.
+- **Delete:** on darkride.ai, a file or folder you delete goes to the **Trash** (the last row of the folder tree) for
+  30 days. While it's there, every world that uses it loses it. Click **Restore** to put it back where it was, with
+  the same link (if something there now has its name, it comes back with a number added, like *Chair 2.glb*). Files
+  in the Trash still count toward your 1 GB: to free the space sooner, click **Delete Now** on an item, or **Empty
+  Trash**. These can't be undone, so if you signed in a while ago, darkride.ai asks you to sign in again first. In
+  the Darkride app, deleting from My Files is still for good: it can't be brought back.
 
 <img src="./images/files-search.png" width="700" alt="My Files: searching for tree lists 11 matches from several folders, each with the folder it's in">
 
@@ -298,6 +304,6 @@ These are today's settings and may change.
 | "*Name* is changing this world in another instance." | Someone else is editing it. Join their instance, or wait until they're done. |
 | "This instance's server is about to be retired. Start a new instance to edit." | Save if you can, then open a new instance. |
 | "You're banned from this world" | The world's owner has banned you. |
-| "Storage is full" (My Files) | Delete files you don't need. |
+| "Storage is full", "My Files is full", or there isn't room for a file in My Files | Delete files you don't need. Files you delete on darkride.ai wait in the **Trash** for 30 days and still count toward your space: open **Trash** in My Files on darkride.ai and click **Empty Trash** to free it now. |
 
 Stuck? Ask on [Darkride's Discord](https://darkride.ai/discord), or email [support@darkride.ai](mailto:support@darkride.ai).

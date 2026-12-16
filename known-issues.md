@@ -52,7 +52,7 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 - **In Build mode, pressing Delete or Backspace right after you drag a model or image in from My Files can delete
   the file from My Files instead of the copy in the world.** It can't be brought back, and every world that uses it
   loses it. After you drop something, click it in the view before you press Delete. If a box says "Every world that
-  uses it will lose it", click **Cancel**. A fix is planned for 1.1.6.
+  uses it will lose it", click **Cancel**. A fix is planned.
 - **When a world on your own computer first turns you away (full, wrong version, not allowed, timed out) and then lets you
   in by itself,** its entity scripts that are files on your computer don't run until you reload the world's content or
   visit it again.
