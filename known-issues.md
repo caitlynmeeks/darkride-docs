@@ -83,7 +83,11 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   send you the call. Reading them with `getAvatarEntityData` works. We're fixing it.
 - **In Build mode, a model you add that takes more than about 5 seconds to load can come in at the wrong size,**
   stretched or squeezed to fit a 1 m box. Once it shows, select it and set all three **Scale** numbers to 1 in the
-  Inspector (1 is the model's own size). A fix is planned for 1.1.6.
+  Inspector (1 is the model's own size). A fix is planned.
+- **Lines can draw black instead of their color.** Line entities made by scripts (`type: "Line"`), shapes with
+  **Primitive Mode** set to **Wireframe**, and the **World Axes** (**Developer > Render**) draw black, or in their
+  color only where they face the sun. PolyLines aren't affected, so a PolyLine can stand in for a line for now. A fix
+  is planned.
 
 ## Frame rate
 
@@ -161,10 +165,10 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   baked light, and look darker in the shade than they should (the sun and lamps still light them). With Vulkan off it
   looks right: untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
 - **With Vulkan on, Build mode doesn't draw the outline around what you've selected.** The **Entities** list still
-  shows what's selected, and so do the handles while you move, rotate or scale it. A fix is planned for 1.1.6. To see
+  shows what's selected, and so do the handles while you move, rotate or scale it. A fix is planned. To see
   the outline now, untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
 - **With Vulkan on, the lines Build mode draws to show a zone, a light's range, a particle effect or a selected
-  vehicle's wheels and seats are thinner and paler** than with OpenGL. A fix is planned for 1.1.6. To see them as
+  vehicle's wheels and seats are thinner and paler** than with OpenGL. A fix is planned. To see them as
   before, untick **Developer > Render > Use Vulkan (experimental)** and restart Darkride.
 - **With Vulkan on, Build mode can draw only part of its grid:** you may see just a patch of it, and its blue centre
   line may be missing. A fix is planned. To see the whole grid, untick **Developer > Render > Use Vulkan
@@ -175,7 +179,7 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 - **With Vulkan on, in a large, detailed world, the view can pause many times as you pass through places you haven't
   been since you started Darkride,** also while riding. Each pause is brief: the whole view stops for a moment and goes
   on, and a vehicle, its riders and the camera stay together. Much of this comes from a large image (texture) being
-  sent to the graphics card in one piece; a fix for that is planned for 1.1.6
+  sent to the graphics card in one piece; a fix for that is planned
   ([#116](https://github.com/caitlynmeeks/darkride-interface/issues/116)). We're still looking into the rest. OpenGL
   doesn't pause this way: to avoid it, untick **Developer > Render > Use Vulkan (experimental)** and restart
   Darkride.
