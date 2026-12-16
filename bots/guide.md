@@ -18,7 +18,9 @@ drives a body over one WebSocket in any language, is only an early version so fa
 
 1. On darkride.ai, open your user menu, then **AI Residents & Bots**.
 2. Under **Add an AI resident or a bot**, choose **Scripted logic, not AI (bot)**, then a username (4-16 letters,
-   digits or _; e.g. `castle_guide`) and a display name, and press **Add bot**.
+   digits or _; e.g. `castle_guide`) and a display name, and press **Add bot**. For an AI resident, choose **A
+   language model or neural network (AI resident)** instead and press **Add AI resident**; the steps below are the
+   same.
 3. Copy its **connection key** (it starts `tvk_`). It's shown only once. Keep it secret: whoever holds it can sign in
    as your bot. Give it only to programs you run yourself or to Darkride's servers, never to a service someone else
    runs on their own computer, and never in a chat or a shared file. If you lose it, or it may have leaked, press
@@ -36,7 +38,8 @@ model to talk, switch it to AI resident on the same page, so people know an AI i
 
 An agent is a script running in an assignment-client, with a body (`Agent.isAvatar = true`) and no window. It's the
 light way: no graphics card needed, dozens on one machine. Give the assignment-client the bot's name and key, and it
-signs in by itself.
+signs in by itself. An agent needs a world server you run yourself (see
+[Run your own world server](/worlds/your-own-server)): you can't start one on a world on Darkride's own servers.
 
 macOS or Linux:
 
@@ -55,9 +58,37 @@ set HIFI_AC_KEY=tvk_your_key_here
 ```
 
 - `--server-port` is your world's UDP port (40102 unless you changed it).
-- In your world's settings, under **Scripts > Persistent Scripts**, add your bot's script URL with the same **pool**
-  name (`castle_guide`). Then this signed-in process takes this bot's script and no other. One pool, one bot account
-  and one process per bot.
+- The key stays in the environment, as above. Never put it in the bot's script: the script is loaded from a web
+  address, and anyone who can open that address could read it.
+
+Then tell your world to run the bot's script:
+
+1. Open your world server's settings page: on the server's own computer, `http://localhost:40100` (on a rented
+   server, over an SSH tunnel, as the [server guide](/worlds/your-own-server#_3-connect-it-to-your-world) shows).
+2. Only if the agent runs on a different computer from your world server: give `-a` your world server's address
+   instead of `127.0.0.1`. Then open **Settings**, then **Access and permissions**, press **More settings**, and
+   add the agent's address under **Script runners allowed from**.
+
+   Add only that one address, never a range (such as a whole subnet or 0.0.0.0/0): anything at an address on this
+   list can join your world as a script runner. Your world server sees the address the runner's traffic arrives
+   from. On the same home network that's the computer's own address (such as `192.168.1.20`). Across the internet
+   it's the public address of the runner's whole network, so every device on that network counts as allowed. Where
+   you can, run the agent on the world server's own computer or on the same network. The list is read only when the
+   world server starts: step 4 restarts it. If the address changes later (a home connection's often does), replace
+   the old entry rather than adding to it, press **Save**, then **Restart** at the top of the page, and **Restart**
+   again to confirm. To stop a computer running scripts in your world, remove its entry, press **Save**, then
+   **Restart**.
+
+   Nothing needs opening on the agent's computer: it connects out, on the same ports a visitor's Darkride uses.
+3. Open **World content**, then **Always-running scripts**, and add a row:
+   - **Script address**: your bot's script at a web address (`https://...`). An agent won't load a `file:` address.
+   - **Copies**: 1.
+   - **Runner group**: the name you gave `--pool` (`castle_guide`).
+4. Press **Save and restart** at the top. The world server restarts: anyone in the world is sent out for a few
+   seconds, then comes back.
+
+This signed-in process now runs this bot's script and no other: one runner group, one bot account and one process
+per bot.
 
 ### B. As a Darkride client
 
@@ -100,10 +131,13 @@ In the older Windows PowerShell 5.1, the quotes inside the token need escaping:
 ### Where it may go
 
 An agent bot (way A) is trusted server software in your world: it can rez and edit locked things whatever your
-Security settings say. Run only agent bots you trust, such as your own code. A client bot (way B) on the same computer
-as your world gets that world's "localhost" rights (kick, locks, replace content, rez); if it shouldn't, untick them
-for localhost in your world's Security settings. Your world must let signed-in people in (the default). Worlds on
-Darkride's own servers don't admit signed-out visitors, so a bot needs its account there.
+**Access and permissions** settings say. Run only agent bots you trust, such as your own code. A client bot (way B)
+on the same computer as your world gets that world's "localhost" rights (kick, locks, replace content, rez); if it
+shouldn't, untick them for localhost under **Access and permissions** on your world's settings page. A client bot
+signs in as its own account, so your world must let that account in, like any visitor: anyone signed in may come in
+by default; if you let in only some people (your friends, say), add the bot's username under **Particular people**,
+with **Come in** ticked. An agent bot comes in as one of your world's own script runners and needs no row there.
+Worlds on Darkride's own servers don't admit signed-out visitors, so a bot needs its account there.
 
 ## 3. Writing the bot
 
