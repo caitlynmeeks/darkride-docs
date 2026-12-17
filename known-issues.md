@@ -84,6 +84,10 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 - **In Build mode, a model you add that takes more than about 5 seconds to load can come in at the wrong size,**
   stretched or squeezed to fit a 1 m box. Once it shows, select it and set all three **Scale** numbers to 1 in the
   Inspector (1 is the model's own size). A fix is planned.
+- **While Darkride is quitting, some calls a script makes from its `Script.scriptEnding` handler or an entity
+  script's `unload` do nothing.** They return an empty or meaningless value, such as an empty list or `0`, with no
+  error: for example, `MyAvatar.getAnimationRoles()` can return an empty list. Collect what you need before then, and
+  keep it in your own variables.
 - **Text entities' built-in fonts can't show Chinese, Japanese or Korean characters, emoji, or symbols such as ★ and ♥
   yet.** Those characters are left out and the rest of the text shows, though the line may wrap early or sit slightly
   off center. Greek and Cyrillic letters show only in the default font (Roboto), not in Courier, Inconsolata or
