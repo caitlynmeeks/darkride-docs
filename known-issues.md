@@ -257,6 +257,13 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 - **On a Mac, undocking a panel while you ride freezes the view for about a quarter of a second.** Undock panels
   before you get on; docking them back while you ride is fine.
 
+## Your own world server
+
+- **If objects, sound or other people stay missing after your world's server froze or was paused,** stop the assignment
+  clients and start them again with the same command. Step 2 of
+  [Run your own world server](/worlds/your-own-server#_2-install-and-start-the-server) has the command and how to stop
+  them. A fix is planned.
+
 ## The radio
 
 - **It plays through your computer's default sound output.** Darkride's volume doesn't change it: use the radio's own

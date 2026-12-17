@@ -82,6 +82,19 @@ networks** (your home network). Otherwise visitors can't reach the server, even 
 On a rented Windows server, don't click **Allow**. Open only the UDP ports from step 4 in Windows Defender Firewall
 (an inbound rule for UDP 40102 and 40110 to 40115), so the settings page stays reachable only from the server itself.
 
+### Stop the server
+
+First wait a minute after your last change to the world, so it's saved. Stop the assignment clients, then the domain
+server if you're stopping everything. On Linux:
+
+```sh
+pkill -f 'assignment-client -n'
+pkill -f 'server.AppDir/domain-server'
+```
+
+The first line stops the assignment clients, and the second stops the domain server. If you run more than one world on
+this computer as the same user, these lines stop them all.
+
 ## 3. Connect it to your world
 
 1. **Open the server's settings page.** On the computer running the server, open `http://localhost:40100` in a
@@ -209,7 +222,7 @@ give an item a script, can't make Web items or zones, and can change or delete o
 server refuses goes back to how it was. To let someone build with scripts, give them the right to make permanent
 items under **Access and permissions**.
 
-1. **Stop the server**: the assignment clients first, then the domain server.
+1. **[Stop the server](#stop-the-server)**: the assignment clients first, then the domain server.
 2. **Back it up**: copy the server's whole data folder (see [Where your world is kept](#where-your-world-is-kept)).
    Each new version may update the world file to a newer format, so this copy is your way back.
 3. **Swap in the new version.**
@@ -262,6 +275,8 @@ Inside it:
   **Instances** to **Nobody (off)**.
 - **People can't connect, or arrive to an empty world.** One or more UDP ports aren't open. Check all seven: 40102
   and 40110 to 40115 (and 40116 if vehicle physics is on).
+- **If objects, sound or other people stay missing after your world's server froze or was paused,** stop the assignment
+  clients and start them again with the same command. Step 2 has the command and [how to stop them](#stop-the-server).
 - **A script doesn't load.** Check its address: see
   [Where to put your world's scripts](#where-to-put-your-world-s-scripts). The server leaves out a script it won't
   load and writes one line about it ("loaded without its script") in `assignment-client.log` (on Windows, in the
