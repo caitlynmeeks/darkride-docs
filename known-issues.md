@@ -84,6 +84,11 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 - **In Build mode, a model you add that takes more than about 5 seconds to load can come in at the wrong size,**
   stretched or squeezed to fit a 1 m box. Once it shows, select it and set all three **Scale** numbers to 1 in the
   Inspector (1 is the model's own size). A fix is planned.
+- **Text entities' built-in fonts can't show Chinese, Japanese or Korean characters, emoji, or symbols such as ★ and ♥
+  yet.** Those characters are left out and the rest of the text shows, though the line may wrap early or sit slightly
+  off center. Greek and Cyrillic letters show only in the default font (Roboto), not in Courier, Inconsolata or
+  Timeless. Accented letters such as é, ñ and ü show in every font. To show other text, put it in an image (an Image
+  entity) or on a web page (a Web entity). A fix is planned.
 - **Lines can draw black instead of their color.** Line entities made by scripts (`type: "Line"`), shapes with
   **Primitive Mode** set to **Wireframe**, and the **World Axes** (**Developer > Render**) draw black, or in their
   color only where they face the sun. PolyLines aren't affected, so a PolyLine can stand in for a line for now. A fix
