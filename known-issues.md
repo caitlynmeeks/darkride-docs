@@ -130,6 +130,11 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 
 ## Avatars
 
+- **Something you wear on your avatar can come back a different size the next time you start Darkride:** a little
+  smaller if your avatar is shorter than your height in Settings, a little larger if it's taller. It happens after you
+  put it on or change it, and it stays that size. If a script of yours sets a worn item's size with
+  `Entities.editEntity` and `dimensions`, set it again after each change to the item, and judge it after your next
+  start: until then it looks the wrong size. A fix is planned.
 - **The first time a Lightling comes into view after you start Darkride, the view may freeze for a moment** while
   Darkride gets the Lightling's look ready. It happens once per start, and we're working on a fix.
 
@@ -217,6 +222,10 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   ([#139](https://github.com/caitlynmeeks/darkride-interface/issues/139)). Push to talk has a separate switch for the
   headset: turning it on at your desk doesn't turn it on in VR, so turn it on in **Settings** > **Sound** with the
   headset on.
+- **In a headset with push to talk on, pressing both grips about halfway or more opens your microphone, even when you
+  only mean to hold something,** and people nearby can hear you. One grip alone doesn't. Muting yourself doesn't stop
+  it: pressing both grips turns Mute off. To keep your microphone closed, put the headset on and, in **Settings** >
+  **Sound**, turn **Push to talk** off and check that **Mute** is on. To talk, turn Mute off. A fix is planned.
 - **In a headset, pressing a text box on a web page in the world brings up the page's own small keyboard,** not the VR
   screen's. To type with the VR screen's keyboard, bring it up first with the keyboard button, then press the box, and
   type once the keyboard's line says "Typing in a page in this world". The page's small keyboard may still show.
