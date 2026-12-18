@@ -92,7 +92,8 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   yet.** Those characters are left out and the rest of the text shows, though the line may wrap early or sit slightly
   off center. Greek and Cyrillic letters show only in the default font (Roboto), not in Courier, Inconsolata or
   Timeless. Accented letters such as é, ñ and ü show in every font. To show other text, put it in an image (an Image
-  entity) or on a web page (a Web entity). A fix is planned.
+  entity) or on a web page (a Web entity). A fix is planned
+  ([#138](https://github.com/caitlynmeeks/darkride-interface/issues/138)).
 - **Lines can draw black instead of their color.** Line entities made by scripts (`type: "Line"`), shapes with
   **Primitive Mode** set to **Wireframe**, and the **World Axes** (**Developer > Render**) draw black, or in their
   color only where they face the sun. PolyLines aren't affected, so a PolyLine can stand in for a line for now. A fix
@@ -204,6 +205,12 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 
 ## VR
 
+- **In a headset, push to talk is the grip buttons on both controllers, held together.** Let go of either one to stop.
+  Darkride doesn't tell you this yet: **Settings** > **Sound** says to hold T, which is the desktop's key, and the
+  microphone sign says only "Hold to talk". A fix is planned
+  ([#139](https://github.com/caitlynmeeks/darkride-interface/issues/139)). Push to talk has a separate switch for the
+  headset: turning it on at your desk doesn't turn it on in VR, so turn it on in **Settings** > **Sound** with the
+  headset on.
 - **In a headset, pressing a text box on a web page in the world brings up the page's own small keyboard,** not the VR
   screen's. To type with the VR screen's keyboard, bring it up first with the keyboard button, then press the box, and
   type once the keyboard's line says "Typing in a page in this world". The page's small keyboard may still show.
