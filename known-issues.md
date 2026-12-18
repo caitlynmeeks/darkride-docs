@@ -219,6 +219,11 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 
 ## Vehicles
 
+- **In a world you're visiting, you can sit in the driver's seat of a go-kart or other vehicle its builder placed
+  permanently, but it won't move,** because visitors usually can't edit permanent things there. Vehicles a script
+  places for a limited time, like the rovers in Darkside, work for everyone. In your own world, have a server script
+  place the vehicles visitors drive, with a `lifetime` (in seconds). The vehicle disappears when that runs out, so
+  have the script place a new one when someone clicks, as Darkside's rover pad does. A fix is planned.
 - **On a world server older than 1.1.5.1, locking a ride's Track or its cars can stop the ride for other visitors.**
   This includes worlds hosted by Darkride until their servers are updated. It can stay stopped after the world
   restarts. On such a server, leave a ride's Track and its cars unlocked. If a ride has stopped this way, unlock the
