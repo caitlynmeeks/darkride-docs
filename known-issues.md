@@ -226,6 +226,9 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   only mean to hold something,** and people nearby can hear you. One grip alone doesn't. Muting yourself doesn't stop
   it: pressing both grips turns Mute off. To keep your microphone closed, put the headset on and, in **Settings** >
   **Sound**, turn **Push to talk** off and check that **Mute** is on. To talk, turn Mute off. A fix is planned.
+- **If you leave VR while pressing both grips, your microphone may be open when you come back,** with **Push to talk**
+  turned off. In the headset, open **Settings** > **Sound** and turn **Push to talk** back on: that closes your
+  microphone until you press both grips again. To avoid it, let go of both grips before you leave VR. A fix is planned.
 - **In a headset, pressing a text box on a web page in the world brings up the page's own small keyboard,** not the VR
   screen's. To type with the VR screen's keyboard, bring it up first with the keyboard button, then press the box, and
   type once the keyboard's line says "Typing in a page in this world". The page's small keyboard may still show.
