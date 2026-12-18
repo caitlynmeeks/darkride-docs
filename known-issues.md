@@ -65,8 +65,14 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   script that names another entity by the ID written in the file finds nothing, and there's no error. A world on a
   world server keeps its IDs. Find the entity by its name instead (`Entities.findEntitiesByName(…)`), or keep the ID
   that `Entities.addEntity(…)` gives you.
-- **Two scripts that `require` the same remote file at the same moment:** the second can get an empty module, with no
-  error. Give each its own address (add `?a=1`, `?b=1`), or require the file in one place.
+- **When several scripts `require` the same file at the same moment, only one may get it:** the others can get an
+  empty module, with no error. A row of identical objects, each with the same script, can meet this. For now, put the
+  module's code in the script itself. A fix is planned.
+- **Scripts share a module they `require` only if its `module.exports` is an object.** If it's a function, text or a
+  number, the file runs again for each script. Export an object instead:
+  `module.exports = { open: function () { … } };`. Then all of a world's entity scripts that load it from the same
+  address share one copy, and when one of them changes a value in it, the others see the change. Each person's app
+  has its own copy, so nothing is shared between people this way. A fix is planned.
 - **Keep userData, and a Material's materialData, under 1,200 bytes.** A longer value isn't saved: a new entity or
   Material with one isn't added, and a change that would make one is ignored. Darkride doesn't show a message about it
   yet. Keep long data in a file instead: put a material in a material file and link it, and have a script load long
