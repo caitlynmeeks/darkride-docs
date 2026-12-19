@@ -95,6 +95,22 @@ pkill -f 'server.AppDir/domain-server'
 The first line stops the assignment clients, and the second stops the domain server. If you run more than one world on
 this computer as the same user, these lines stop them all.
 
+### Check that it's running
+
+Open the settings page, `http://localhost:40100` ([step 3](#_3-connect-it-to-your-world)), in a new tab if it's already
+open, so the old one keeps what it last showed. If it opens, or asks you to sign in, the domain server is running.
+That doesn't tell you about the assignment clients. On Linux, you can check both:
+
+```sh
+pgrep -af 'server.AppDir/domain-server'
+pgrep -af 'assignment-client -n'
+```
+
+The first command prints a line while the domain server is running, and the second prints a line while the
+assignment clients are running. If one prints nothing, that program has stopped. Before you start it again with its
+command from [step 2](#_2-install-and-start-the-server), look at the end of its log, which often shows why it stopped:
+for example, `tail -n 50 domain-server.log` in the folder you started it from. Starting it again empties its log.
+
 ## 3. Connect it to your world
 
 1. **Open the server's settings page.** On the computer running the server, open `http://localhost:40100` in a
@@ -269,8 +285,8 @@ Inside it:
 
 ## If something goes wrong
 
-- **The card still says Offline.** Check that the domain server is running and that the settings page says
-  **Connected**. If you generated a new token since, paste the new one.
+- **The card still says Offline.** Check that the domain server is [running](#check-that-it-s-running) and that the
+  settings page says **Connected**. If you generated a new token since, paste the new one.
 - **The card never says Offline, and people can't get in when your server is down.** Step 1.3 was missed: set
   **Instances** to **Nobody (off)**.
 - **People can't connect, or arrive to an empty world.** One or more UDP ports aren't open. Check all seven: 40102
