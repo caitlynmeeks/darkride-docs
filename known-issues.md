@@ -90,6 +90,10 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 - **In Build mode, a model you add that takes more than about 5 seconds to load can come in at the wrong size,**
   stretched or squeezed to fit a 1 m box. Once it shows, select it and set all three **Scale** numbers to 1 in the
   Inspector (1 is the model's own size). A fix is planned.
+- **A detailed model scaled down very small can have holes in its collision.** With **Collision Shape** set to
+  **Exact, not dynamic**, Darkride leaves out triangles smaller than about 1&nbsp;mm at the model's size in the world.
+  Where a whole area of the model is that fine, people and things can fall through it, with no warning. Make the
+  model larger, use a less detailed model, or choose a different **Collision Shape**.
 - **While Darkride is quitting, some calls a script makes from its `Script.scriptEnding` handler or an entity
   script's `unload` do nothing.** They return an empty or meaningless value, such as an empty list or `0`, with no
   error: for example, `MyAvatar.getAnimationRoles()` can return an empty list. Collect what you need before then, and
