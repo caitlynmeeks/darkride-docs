@@ -28,10 +28,11 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   NVIDIA or AMD card from 2010 on, or Intel HD 4400 (2013) or newer.
 - **Fixed in 1.1.5: Darkride for Mac is notarized by Apple.** The first time, macOS asks whether you want to open an
   app downloaded from the internet: click **Open**.
-- **On a Mac, the first time you open Darkride, it may say it can't reach a world on your own computer,** even though the
-  world is running. We've seen this with a world opened by a number address, such as 127.0.0.1. If macOS is asking whether
-  Darkride can find devices on your local network, answer the question. In both our tests, Darkride kept trying and
-  connected by itself in less than a minute. We're looking into it.
+- **On a Mac, until you've answered macOS's question about your local network, Darkride may say it can't reach a world on your
+  own computer,** even though the world is running. This can happen each time you open Darkride. We've seen it with a world
+  opened by a number address, such as 127.0.0.1. When macOS asks whether Darkride can find devices on your local network,
+  answer it. Even without an answer, Darkride kept trying in our tests and connected by itself in less than a minute. A fix
+  is planned.
 
 ## Arriving in a world
 
