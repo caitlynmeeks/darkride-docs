@@ -44,7 +44,7 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 - **Explore says a Private instance is for "only you", but it isn't.** Private only leaves the instance out of
   Explore's lists; anyone who may come into the world can still join it. The same goes for a Friends instance. To keep
   everyone else out, the world itself must be set to **My friends** or **Only me and admins**; for a world of your
-  own, see [Choose who can come in](/worlds/put-up-a-world#_6-choose-who-can-come-in). We're fixing it.
+  own, see [Choose who can come in](/worlds/put-up-a-world#_6-choose-who-can-come-in). A fix is planned.
 - **In VR, a heavy world can stutter while it loads.** Look at the loading screen and wait for it to finish.
 
 ## Scripts and building
@@ -86,7 +86,7 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   script, or `Avatar.setAvatarEntityData(…)` in a bot (agent) script, leaves the avatar wearing nothing, with no error.
   Add the items one at a time instead: in an app script, `Entities.addEntity(properties, "avatar")` for each one. In
   a bot script, add the items one at a time too; write to [support@darkride.ai](mailto:support@darkride.ai) and we'll
-  send you the call. Reading them with `getAvatarEntityData` works. We're fixing it.
+  send you the call. Reading them with `getAvatarEntityData` works. A fix is planned.
 - **In Build mode, a model you add that takes more than about 5 seconds to load can come in at the wrong size,**
   stretched or squeezed to fit a 1 m box. Once it shows, select it and set all three **Scale** numbers to 1 in the
   Inspector (1 is the model's own size). A fix is planned.
@@ -102,7 +102,7 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   yet.** Those characters are left out and the rest of the text shows, though the line may wrap early or sit slightly
   off center. Greek and Cyrillic letters show only in the default font (Roboto), not in Courier, Inconsolata or
   Timeless. Accented letters such as é, ñ and ü show in every font. To show other text, put it in an image (an Image
-  entity) or on a web page (a Web entity). A fix is planned
+  entity) or on a web page (a Web entity). We're looking into it
   ([#138](https://github.com/caitlynmeeks/darkride-interface/issues/138)).
 - **Lines can draw black instead of their color.** Line entities made by scripts (`type: "Line"`), shapes with
   **Primitive Mode** set to **Wireframe**, and the **World Axes** (**Developer > Render**) draw black, or in their
@@ -114,7 +114,8 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 - **On a display of 100 Hz or more, such as 120 or 144 Hz, Darkride often runs at half the display's rate** (72 frames
   a second on a 144 Hz display), especially in Build mode. Anything that changes the size of the view can set it off,
   such as turning Build mode on or off, or opening or closing a panel docked beside the view, like Chat. Sometimes it
-  starts on its own. It can stay at half rate for a while. A fix is planned. Headsets and 60 or 75 Hz displays aren't affected.
+  starts on its own. It can stay at half rate for a while. Headsets and 60 or 75 Hz displays aren't affected.
+  We're looking into it.
 
 ## Show Keys on Screen
 
@@ -126,7 +127,7 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 ## Make
 
 - **On Windows, Make says Claude Code is "Not found", even when it's installed,** so you can't connect Make on
-  Windows yet. Make looks for Claude Code under the name it has on a Mac. We're fixing it
+  Windows yet. Make looks for Claude Code under the name it has on a Mac. A fix is planned
   ([#122](https://github.com/caitlynmeeks/darkride-interface/issues/122)); until then, Make works on a Mac.
 - **On a few computers, Make can't use Blender.** If Make's Connect step says "Blender isn't available here" even
   though Blender 5.2 or newer is installed, Make couldn't close Blender off on that computer, so it leaves Blender out.
@@ -140,16 +141,13 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   `Entities.editEntity` and `dimensions`, set it again after each change to the item, and judge it after your next
   start: until then it looks the wrong size. A fix is planned.
 - **The first time a Lightling comes into view after you start Darkride, the view may freeze for a moment** while
-  Darkride gets the Lightling's look ready. It happens once per start, and we're working on a fix.
+  Darkride gets the Lightling's look ready. It happens once per start. We're looking into it.
 
 ## Sound
 
-- **Windows: while Darkride is open, a Bluetooth headset can sound thin or noisy, in every app.** Darkride keeps the
-  headset's microphone on even while you're muted, so Windows keeps the headset in its call mode, which sounds thin
-  and can add noise. A fix is on its way. Until then, in Darkride's own **Settings** > **Sound** (not Windows' sound
-  settings), under **Devices**, set **Microphone** to your computer's own microphone and **Speakers** to the headset's
-  "Headphones" entry, not its "Headset" one. If you talk through the headset's microphone, it has to stay in call
-  mode; other voice apps work the same way ([#81](https://github.com/caitlynmeeks/darkride-interface/issues/81)).
+- **On Windows, after you go to another world, a Bluetooth headset may make squelching noises while your computer's own
+  microphone is selected.** One person has reported this, and we haven't seen it ourselves yet. We're looking into
+  it. If you hear it too, write to [support@darkride.ai](mailto:support@darkride.ai).
 
 ## Web pages in worlds
 
@@ -172,12 +170,6 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   look right. Until it's fixed, use solid panels, or leave soft shadows and faded edges out of see-through Web
   entities. Seen on a Mac; not checked on Windows yet
   ([#82](https://github.com/caitlynmeeks/darkride-interface/issues/82)).
-
-## Chat
-
-- **If chat at chat.darkride.ai shows "Reconnecting…" after you signed out everywhere or reset your password:** click
-  the gear (**User Settings**) next to your name at the bottom left, then **Log Out**, then **Sign in with Darkride**.
-  Clearing chat.darkride.ai's site data in your browser and reloading also works. A fix is on its way.
 
 ## Vulkan
 
@@ -260,38 +252,27 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 - **A vehicle's extra parts can stay behind when it rides on another vehicle,** such as a kart parked on the
   airship's deck. For a vehicle of your own, build those parts into the body's model.
 - **In first person on a vehicle's seat, turning the view can turn your avatar's body on the seat.**
-- **Driven vehicles (cars, karts, rovers) can fall through roads and walls made from imported models.** This happens
-  when the world's server moves the vehicles: in worlds on Darkride's servers that have vehicles, and on your own world
-  server when **Run vehicle physics on the server** is on. A car then collides only with Terrain, Track entities,
-  shapes (Box, Sphere, Cylinder and the like) and models whose **Collision Shape** is **Box** or **Sphere**. It goes
-  through a model with any other Collision Shape. People on foot aren't affected, and neither is the monorail or
-  anything else that rides a Track. Until it's fixed, either of these gets around it:
-  - Put Boxes under the road and along its walls, and turn off their **Visible** setting. For a flat stretch of road,
-    you can instead set the model's **Collision Shape** to **Box**. A Terrain under the road works too.
-  - On your own world server: in its settings page, under **Vehicle physics**, turn off **Run vehicle physics on the
-    server** (saving restarts the world server). Each car is then moved by one visitor's Darkride and collides with
-    models again, though it looks a little less steady to everyone else.
-- **A vehicle's extra parts can stay behind when it moves.** Only its body and wheels go: the Go-kart from the
-  **Create** menu leaves its seat back, steering wheel and bumper where it started, and parts you add to a vehicle
-  do the same. For a vehicle of your own, build those parts into the body's model, so there's nothing to leave
-  behind. We're fixing it.
-- **In VR, your view can slide while you ride.** On the monorail or another vehicle, the view can slide around in
-  small circles while the car is stopped, or drift off the car while it moves. If it does, teleport out, or step off
-  at a stop. Riding on the desktop isn't affected. We're fixing it.
-- **In VR, put the screen away (press Y) before you ride.** It hasn't been checked on vehicles yet.
+- **In a world made before 1.1.5, driven vehicles (cars, karts, rovers) can fall through roads and walls made from
+  models.** This happens where the world's server moves the vehicles: in worlds on Darkride's servers that have
+  vehicles, and on your own world server when **Run vehicle physics on the server** is on. To fix it in a world of
+  yours, turn on **Build** mode, set each of those models' **Collision Shape** to **Exact, not dynamic**, then choose
+  **Build > Make All Drivable**: see [Make a model drivable](/worlds/drivable-models). If you run your own world server,
+  update it to 1.1.5 or newer first.
+- **In VR, put the VR screen away (press Y) before you sit in a vehicle.** The screen works while you stand on the
+  moving monorail, but it hasn't been checked from a seat yet, including the Go-kart's.
 - **Things attached to the avatar's sensor joint (`parentJointIndex` 65534) look misplaced to everyone watching while
-  the avatar rides a vehicle.** They're right again once the avatar steps off. We're fixing it.
+  the avatar rides a vehicle.** They're right again once the avatar steps off. A fix is planned.
 - **On the monorail, the world can slide a little for a moment as you come into or leave a station.** The car itself
-  stays smooth. We're tuning it.
+  stays smooth. We're looking into it.
 - **On a moving vehicle (the monorail, a car, a moving platform), its railings and things you carry can flick back
-  slightly for a moment now and then.** The vehicle itself stays smooth. We're fixing it.
+  slightly for a moment now and then.** The vehicle itself stays smooth. We're looking into it.
 - **On the monorail or in a car, kart or rover, the ride can jump forward or back for a moment when your
   connection's ping changes,** and once more about half a minute after it settles. Only you see the jump; if you're
   driving, steering can also feel rougher while it lasts. A steadier connection (wired, or strong Wi-Fi rather than
-  mobile data) avoids it. We're fixing it ([#73](https://github.com/caitlynmeeks/darkride-interface/issues/73)).
+  mobile data) avoids it. A fix is planned ([#73](https://github.com/caitlynmeeks/darkride-interface/issues/73)).
 - **A monorail car, or anything else that rides a Track, can stop far away and never arrive for you.** It can happen
   while you stay in one place and it goes a long way round behind you. The car itself keeps running, and people
-  riding it aren't affected. To get it back, leave the world and come back, or restart Darkride. A fix is planned.
+  riding it aren't affected. To get it back, leave the world and come back, or restart Darkride. We're looking into it.
 - **On a Mac, undocking a panel while you ride freezes the view for about a quarter of a second.** Undock panels
   before you get on; docking them back while you ride is fine.
 
@@ -307,7 +288,7 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 - **It plays through your computer's default sound output.** Darkride's volume doesn't change it: use the radio's own
   volume slider, or your computer's volume.
 - **On Windows, keep the Radio in its own window (don't dock it).** Docked, its page may not draw on some graphics
-  cards: it shows the wrong picture or none (the music plays on). We're fixing it.
+  cards: it shows the wrong picture or none (the music plays on). We're looking into it.
 
 In VR:
 
