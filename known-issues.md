@@ -28,6 +28,10 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   NVIDIA or AMD card from 2010 on, or Intel HD 4400 (2013) or newer.
 - **Fixed in 1.1.5: Darkride for Mac is notarized by Apple.** The first time, macOS asks whether you want to open an
   app downloaded from the internet: click **Open**.
+- **On a Mac, the first time you open Darkride, it may say it can't reach a world on your own computer,** even though the
+  world is running. We've seen this with a world opened by a number address, such as 127.0.0.1. If macOS is asking whether
+  Darkride can find devices on your local network, answer the question. In both our tests, Darkride kept trying and
+  connected by itself in less than a minute. We're looking into it.
 
 ## Arriving in a world
 
@@ -46,6 +50,9 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   everyone else out, the world itself must be set to **My friends** or **Only me and admins**; for a world of your
   own, see [Choose who can come in](/worlds/put-up-a-world#_6-choose-who-can-come-in). A fix is planned.
 - **In VR, a heavy world can stutter while it loads.** Look at the loading screen and wait for it to finish.
+- **If you go from a world to a world file and straight back to the same world, the loading screen can stay up,** even
+  though the world has opened. If that happens, restart Darkride. To avoid it, go to another world before you go back. A
+  fix is planned.
 
 ## Scripts and building
 
