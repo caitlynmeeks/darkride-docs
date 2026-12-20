@@ -153,6 +153,14 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 
 ## Sound
 
+- **With Push to talk on, Ctrl + M can turn your microphone on instead of muting it, and turn Push to talk off.** If you
+  pressed it, open **Settings** > **Sound** and turn **Push to talk** back on: that closes your microphone. You don't need
+  the shortcut with Push to talk: your microphone stays off until you hold the key to talk. We found this by reading the
+  code and haven't tried it in the app yet. A fix is planned.
+- **Holding down Ctrl + M, the Mute shortcut, can switch Mute on and off again and again.** When you let go, your
+  microphone may be on, so people could hear you when you meant to mute. With Push to talk off, tap the keys once
+  instead, then check that the microphone sign says **Muted**. We found this by reading the code too, and haven't tried
+  it in the app yet. A fix is planned ([#142](https://github.com/caitlynmeeks/darkride-interface/issues/142)).
 - **On Windows, after you go to another world, a Bluetooth headset may make squelching noises while your computer's own
   microphone is selected.** One person has reported this, and we haven't seen it ourselves yet. We're looking into
   it. If you hear it too, write to [support@darkride.ai](mailto:support@darkride.ai).
