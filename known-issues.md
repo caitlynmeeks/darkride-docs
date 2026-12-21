@@ -51,9 +51,9 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   everyone else out, the world itself must be set to **My friends** or **Only me and admins**; for a world of your
   own, see [Choose who can come in](/worlds/put-up-a-world#_6-choose-who-can-come-in). A fix is planned.
 - **In VR, a heavy world can stutter while it loads.** Look at the loading screen and wait for it to finish.
-- **If you go from a world to a world file and straight back to the same world, the loading screen can stay up,** even
-  though the world has opened. If that happens, restart Darkride. To avoid it, go to another world before you go back. A
-  fix is planned.
+- **If you go from a world to a world file and straight back to the same world, the loading screen can stay up,** and
+  the world doesn't finish opening. If that happens, restart Darkride. To avoid it, go to another world before you go
+  back. A fix is planned.
 
 ## Scripts and building
 

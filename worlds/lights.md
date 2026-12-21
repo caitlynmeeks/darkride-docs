@@ -50,7 +50,7 @@ one, use its **Cookie** setting:
   to the **images** folder in your My Files, as a public file, and fills in its link. You need to be signed in. Keep
   the image public: a private image won't load for your visitors.
 - **From the web:** paste the image's web address into the field and press Return.
-- **From the Assets panel:** drag the image onto the **Cookie** row.
+- **From the My Files panel:** drag the image onto the **Cookie** row.
 
 To take a cookie off, click the **×** beside the field.
 
