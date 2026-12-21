@@ -61,6 +61,9 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   the file from My Files instead of the copy in the world.** It can't be brought back, and every world that uses it
   loses it. After you drop something, click it in the view before you press Delete. If a box says "Every world that
   uses it will lose it", click **Cancel**. A fix is planned.
+- **Uploading a file to My Files replaces a file with the same name in that folder, without asking,** on darkride.ai and
+  when you drop a file into Build mode. Every world that uses the old file changes, and the old file can't be brought back.
+  To keep both, rename your file before you upload it: change at least one letter or number. A fix is planned.
 - **When a world on your own computer first turns you away (full, wrong version, not allowed, timed out) and then lets you
   in by itself,** its entity scripts that are files on your computer don't run until you reload the world's content or
   visit it again.
