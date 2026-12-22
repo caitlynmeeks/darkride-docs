@@ -68,6 +68,11 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 - **Terrain you paint while signed out isn't saved.** Terrain is saved as a file in your My Files, so sign in before you
   paint. Signing in afterwards reloads the world, and the painting is lost. Leaving the world loses it too, and Darkride
   doesn't ask first.
+- **If a world stops answering while you're building, your latest changes can be lost.** For about half a minute
+  nothing tells you, and Build mode looks normal; then a window says Darkride can't reach the world. If the world comes
+  back sooner, you may see no sign at all. Anything you added, moved, changed or deleted in that time may never have
+  reached the world, which then stays as it was before, for everyone. If a world seems stuck, or that window appears,
+  wait until the world answers. Then leave it and come back, and check the last things you did. A fix is planned.
 - **When a world on your own computer first turns you away (full, wrong version, not allowed, timed out) and then lets you
   in by itself,** its entity scripts that are files on your computer don't run until you reload the world's content or
   visit it again.
