@@ -73,6 +73,11 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   back sooner, you may see no sign at all. Anything you added, moved, changed or deleted in that time may never have
   reached the world, which then stays as it was before, for everyone. If a world seems stuck, or that window appears,
   wait until the world answers. Then leave it and come back, and check the last things you did. A fix is planned.
+- **If the connection drops for a few seconds while you're building, changes you make in that time may not reach the
+  world,** even though most of them look finished on your screen. They can arrive later, when you make your next change,
+  or not at all. A change that arrives late can also replace a newer one to the same thing, yours or someone else's. You
+  may see no sign of a drop at all. If you think there was one, leave the world and come back, then check the last
+  things you did and do again what's missing. A fix is planned.
 - **When a world on your own computer first turns you away (full, wrong version, not allowed, timed out) and then lets you
   in by itself,** its entity scripts that are files on your computer don't run until you reload the world's content or
   visit it again.
