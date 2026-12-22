@@ -5,7 +5,7 @@ description: "A tablet button."
 
 # TabletButtonProxy
 
-<div class="api-kind" v-pre><strong>Class.</strong> Can be used in: client scripts, entity scripts, avatar scripts.</div>
+<div class="api-kind" v-pre><strong>Class.</strong> Can be used in: client scripts. A world's entity scripts and scripts that come with an avatar can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>A tablet button. In toolbar mode (Developer &gt; UI &gt; Tablet Becomes Toolbar), the tablet button is displayed on the toolbar.</p>
  <p>Create a new button using <a href="TabletProxy#addButton"><code>TabletProxy#addButton</code></a>.</p></div>

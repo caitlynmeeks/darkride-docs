@@ -29,7 +29,7 @@ away in 1.1.4.
 
 ## The kinds of script
 
-Each page says which kinds of script can use it.
+Most pages say at the top which kinds of script can use them.
 
 | Kind | Where it runs |
 | --- | --- |
@@ -42,8 +42,9 @@ Each page says which kinds of script can use it.
 The engine's own notes call client scripts "Interface scripts", entity scripts "client entity scripts" and agents
 "assignment client scripts".
 
-Since 1.1.2, a world's entity scripts (its scripts on visitors' computers) can use only the parts of the API a world
-needs; your own client scripts can use everything. A page a world's entity scripts can't use says so at the top.
+Since 1.1.2, a world's entity scripts (its scripts on visitors' computers) can use only part of the API. Since 1.1.4,
+the same goes for scripts that come with an avatar. Your own client scripts can use all of it, except the few pages
+for agents and server entity scripts only. A page that a world's or an avatar's scripts can't use says so at the top.
 
 ## Most used
 

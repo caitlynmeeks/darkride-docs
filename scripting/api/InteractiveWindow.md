@@ -5,7 +5,7 @@ description: "An InteractiveWindow can display either inside Darkride or in its 
 
 # InteractiveWindow
 
-<div class="api-kind" v-pre><strong>Class.</strong> Can be used in: client scripts, entity scripts, avatar scripts.</div>
+<div class="api-kind" v-pre><strong>Class.</strong> Can be used in: client scripts. A world's entity scripts and scripts that come with an avatar can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>An <code>InteractiveWindow</code> can display either inside Darkride or in its own window separate from the Darkride window. The window content is defined by a QML file, which can optionally include a <code>WebView</code> control that embeds an HTML web page. (The <code>WebView</code> control is defined by a "WebView.qml" file included in the Darkride install.)</p>
  <p>Create using <a href="Desktop#createWindow"><code>Desktop.createWindow</code></a>.</p></div>

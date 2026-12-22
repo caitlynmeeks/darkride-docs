@@ -5,7 +5,7 @@ Left out as not in this version: Midi. Types on a page of their own: Entities. "
 
 ## Pages marked: a world's entity scripts can't use them (ALLOWED_GLOBALS in ScriptApiPolicy.cpp)
 
-AvatarBookmarks, LODManager, LocationBookmarks, Friends, AccountServices, Account, GlobalServices, Clipboard, Desktop, DialogsManager, DiskCache, Keyboard, Menu, Performance, Render, AvatarInputs, Panels, Snapshot, Reticle, Resources, File, Recording, Scene, ScriptDiscoveryService, Users, Paths, ResourceRequestObserver, Workload, OffscreenFlags, OverlayWebWindow, OverlayWindow, Toolbars
+AvatarBookmarks, LODManager, LocationBookmarks, Friends, AccountServices, Account, GlobalServices, ChatCommand, Clipboard, Desktop, DialogsManager, DiskCache, Keyboard, Menu, Performance, Render, AvatarInputs, InteractiveWindow, Panels, Snapshot, AudioStats.AudioStreamStats, Reticle, Resources, File, Recording, Scene, ScriptDiscoveryService, ScriptsModel, ScriptsModelFilter, Users, Paths, ResourceRequestObserver, Workload, OffscreenFlags, OverlayWebWindow, OverlayWindow, TabletButtonProxy, ToolbarProxy, Toolbars
 
 ## Old names changed on the pages (to fix in the engine notes)
 

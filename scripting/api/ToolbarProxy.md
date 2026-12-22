@@ -5,7 +5,7 @@ description: "An instance of a toolbar."
 
 # ToolbarProxy
 
-<div class="api-kind" v-pre><strong>Class.</strong> Can be used in: client scripts, entity scripts, avatar scripts.</div>
+<div class="api-kind" v-pre><strong>Class.</strong> Can be used in: client scripts. A world's entity scripts and scripts that come with an avatar can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>An instance of a toolbar.</p>
  <p>Retrieve an existing toolbar or create a new toolbar using <a href="Toolbars#getToolbar"><code>Toolbars.getToolbar</code></a>.</p></div>

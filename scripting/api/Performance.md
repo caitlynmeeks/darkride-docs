@@ -5,7 +5,7 @@ description: "The Performance API provides control and information on graphics p
 
 # Performance
 
-<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts. A world's entity scripts can't use this; your own client scripts can.</div>
+<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts. A world's entity scripts and scripts that come with an avatar can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>The <code>Performance</code> API provides control and information on graphics performance settings.</p></div>
 

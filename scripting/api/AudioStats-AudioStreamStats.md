@@ -5,7 +5,7 @@ description: "Statistics for an audio stream."
 
 # AudioStats.AudioStreamStats
 
-<div class="api-kind" v-pre><strong>Class.</strong> Can be used in: client scripts, entity scripts, avatar scripts.</div>
+<div class="api-kind" v-pre><strong>Class.</strong> Can be used in: client scripts. A world's entity scripts and scripts that come with an avatar can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>Statistics for an audio stream.</p>
  <p>Provided in properties of the <a href="AudioStats"><code>AudioStats</code></a> API.</p></div>

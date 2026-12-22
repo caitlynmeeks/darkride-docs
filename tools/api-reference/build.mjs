@@ -48,7 +48,11 @@ const notAvailable = ['Midi']
 // list entity scripts, and says so in one line (globals only, no reasons, no method-level marks).
 // Classes are globals only where the engine registers a constructor; the other class pages are left as they are.
 const worldConstructors = ['OverlayWindow', 'OverlayWebWindow', 'QmlFragment']
-const worldLine = "A world's entity scripts can't use this; your own client scripts can."
+const worldLine = "A world's entity scripts and scripts that come with an avatar can't use this; your own client scripts can."
+// Objects these scripts can't use either: their class isn't on the engine's ALLOWED_CLASSES list (scripting, by read at
+// 1.1.5.3, 2026-12-22). The page's title isn't always the engine's class name, so they're named here.
+const worldCantObjects = ['InteractiveWindow', 'ToolbarProxy', 'TabletButtonProxy', 'ScriptsModel', 'ScriptsModelFilter',
+  'ChatCommand', 'AudioStats.AudioStreamStats']
 function readWorldGlobals(engine) {
   const file = path.join(engine, 'libraries', 'script-engine', 'src', 'ScriptApiPolicy.cpp')
   if (!fs.existsSync(file)) return null
@@ -66,6 +70,7 @@ const worldGlobals = readWorldGlobals(path.resolve(args.engine))
 const worldCant = (page) => {
   const d = page.doclet
   if (!worldGlobals || !(d.scriptTypes || []).includes('clientEntity')) return false
+  if (worldCantObjects.includes(page.title)) return true
   const isGlobal = d.kind === 'class' ? worldConstructors.includes(page.title) : !page.title.includes('.')
   return isGlobal && !worldGlobals.has(page.title)
 }
@@ -610,7 +615,7 @@ away in 1.1.4.
 
 ## The kinds of script
 
-Each page says which kinds of script can use it.
+Most pages say at the top which kinds of script can use them.
 
 | Kind | Where it runs |
 | --- | --- |
@@ -623,8 +628,9 @@ Each page says which kinds of script can use it.
 The engine's own notes call client scripts "Interface scripts", entity scripts "client entity scripts" and agents
 "assignment client scripts".
 
-Since 1.1.2, a world's entity scripts (its scripts on visitors' computers) can use only the parts of the API a world
-needs; your own client scripts can use everything. A page a world's entity scripts can't use says so at the top.
+Since 1.1.2, a world's entity scripts (its scripts on visitors' computers) can use only part of the API. Since 1.1.4,
+the same goes for scripts that come with an avatar. Your own client scripts can use all of it, except the few pages
+for agents and server entity scripts only. A page that a world's or an avatar's scripts can't use says so at the top.
 
 ## Most used
 

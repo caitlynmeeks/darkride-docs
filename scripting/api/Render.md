@@ -5,7 +5,7 @@ description: "The Render API enables you to configure the graphics engine."
 
 # Render
 
-<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts. A world's entity scripts can't use this; your own client scripts can.</div>
+<div class="api-kind" v-pre><strong>Namespace.</strong> Can be used in: client scripts. A world's entity scripts and scripts that come with an avatar can't use this; your own client scripts can.</div>
 
 <div class="api-text" v-pre><p>The <code>Render</code> API enables you to configure the graphics engine.</p></div>
 
