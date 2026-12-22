@@ -1,9 +1,9 @@
 ---
-title: Credits and licences
-description: The work by others that ships inside the Darkride app, and the licences it comes under.
+title: Credits and licenses
+description: The work by others that ships inside the Darkride app, and the licenses it comes under.
 ---
 
-# Credits and licences
+# Credits and licenses
 
 Darkride is built with work by other people. This page lists the work by others that Darkride adds to the app (its
 third-party notices), with thanks. Each notice's full text also ships inside the app, in the file named, and is in
