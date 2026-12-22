@@ -65,6 +65,9 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   in Build mode: when you drop a file into the world, choose one in the Inspector, or upload one in the My Files panel.
   Every world that uses the old file changes, and the old file can't be brought back. To keep both, rename your file
   before you upload it: change at least one letter or number. A fix is planned.
+- **Terrain you paint while signed out isn't saved.** Terrain is saved as a file in your My Files, so sign in before you
+  paint. Signing in afterwards reloads the world, and the painting is lost. Leaving the world loses it too, and Darkride
+  doesn't ask first.
 - **When a world on your own computer first turns you away (full, wrong version, not allowed, timed out) and then lets you
   in by itself,** its entity scripts that are files on your computer don't run until you reload the world's content or
   visit it again.
