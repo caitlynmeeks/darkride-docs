@@ -189,8 +189,20 @@ Nothing runs, and nothing is charged, while you aren't using Make.
 
 ## What Make sends to Claude, and what it keeps
 
-- What you type, the images you add, and what's around you in the world go to Claude. Text that comes from the world
-  is marked as the world's, so Claude treats it as information, never as your instructions.
+- What you type and the images you add go to Claude, through your own Claude account.
+- **What's around you goes to Claude too, including things other people made.** While it works on a request, Make can
+  see the names, settings and text of those things, read scripts that run on visitors' computers and server scripts you
+  can edit, see the messages scripts print, and take pictures. People near you can be in those pictures, with their
+  nametags. Make looks about 20 meters around you, or farther when it needs to.
+- **On a Pro, Max or Ultra plan, please turn off model training first.** When **Help Improve our AI models** is on,
+  Anthropic may train its models on what Make sends, and that can include other people's work. To turn it off, open
+  [Claude's privacy settings](https://claude.ai/settings/data-privacy-controls)
+  ([Anthropic's steps](https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings)).
+  Do it before you start: what Anthropic has already used in training isn't taken back.
+  With an API key, or on a Team or Enterprise plan, Anthropic doesn't train on it unless the account's owner has
+  [chosen to share it](https://code.claude.com/docs/en/data-usage).
+- Text that comes from the world is marked as the world's, so Claude treats it as information, never as your
+  instructions.
 - Make's Claude Code can use only Darkride's building tools and Blender: no Terminal commands, no web browsing, and no
   files outside Make's own folder.
 - Make runs Blender only closed off from the internet and from your other files. On a computer where it can't do
