@@ -230,6 +230,33 @@ Script.update.connect(function (dt) {
 A real guide keeps a list of beats (walk here, say this, wait for the group, cue the door) and plays them one after
 another, pausing when the visitor falls behind: the standard drama manager pattern.
 
+### Let a bot see small things far away
+
+A bot that runs as an agent sees entities through `EntityViewer`. When your script sets a view with
+`EntityViewer.setPosition` or `EntityViewer.setCenterRadius`, the world leaves out entities that are small for their
+distance, however large the radius. In our test, a bot with a radius of 3,900 m got only 2 of 11 entities: a box of 60
+m at 2 km came, but boxes of 1 m came only up to 50 m away.
+
+**Does your bot need the whole world?** Don't set a view. Call only `EntityViewer.queryOctree()`, from the start of
+the script. That's fine for one such bot in a world of a few thousand entities. Don't do it in several bots at once:
+each one receives and keeps the whole world.
+
+**Does it look after one place in a large world?** Keep the view, and let it see smaller things:
+
+```js
+EntityViewer.setPosition({ x: 0, y: 0, z: 0 });
+EntityViewer.setCenterRadius(500);
+EntityViewer.setBoundaryLevelAdjust(-2);    // small things from 4 times as far
+EntityViewer.queryOctree();                 // after every change to the view
+```
+
+The default is 0. Each step down doubles the distance from which a thing is seen: -1 is twice as far, and -5 is 32
+times. Go only as far down as you need, because each step sends your bot more to load and keep. With -5, the bot in
+our test got all 11 entities.
+
+Move the view only when your bot really needs another place: after every move, the world looks through everything in
+view again for your bot. A few times a minute is fine; in a large world, every second is too often.
+
 ## Known issues (fixes are on the way)
 
 - **Your bot is a faint ghost to everyone else.** Its first details (name, body, attachments) go out before it's

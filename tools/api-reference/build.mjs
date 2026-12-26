@@ -99,6 +99,18 @@ const deadHosts = [
   'www.highfidelity.com', 'metaverse.highfidelity.com', 'content.highfidelity.com',
 ]
 
+// Notes the engine has out of date, in the docs' own words until the engine's note is changed: then the entry comes out.
+// The function is not deprecated any more (scripting and servers, 12-26).
+const ownNotes = {
+  'EntityViewer.setBoundaryLevelAdjust': {
+    description: '<p>Sets how small a thing may be for its distance and still be sent to this script. The default is 0. ' +
+      'Each step down doubles the distance from which a thing is seen: -1 is twice as far, and -5 is 32 times. Numbers ' +
+      'above 0 show less. Go only as far down as the script needs, because each step sends it more. Call ' +
+      '{@link EntityViewer.queryOctree|queryOctree} after it.</p>',
+    params: { boundaryLevelAdjust: '<p>How many steps to adjust by, a whole number. The default is 0.</p>' },
+  },
+}
+
 // old names in the notes, changed on the pages; each counted in the report. The notes themselves are scripting's to
 // change in the engine, so this list should shrink release by release. Names the code itself needs (hifi_pbr, the
 // hifi:// address, the system tablet's id, TIVOLI_ settings) stay, with a note on the page (Caity, 11-01).
@@ -233,6 +245,12 @@ for (const d of doclets) {
   else if (isSignal(d)) page.signals.push(d)
   else if (d.kind === 'function') page.functions.push(d)
 
+  const own = ownNotes[d.longname]
+  if (own) {
+    delete d.deprecated
+    d.description = own.description
+    for (const p of d.params || []) if (own.params[p.name]) p.description = own.params[p.name]
+  }
   if (d.memberof === 'Entities' && d.kind === 'function' && commerceFunctions.test(d.name) && !d.deprecated) {
     d.deprecated = commerceLine
   }

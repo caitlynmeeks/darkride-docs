@@ -77,6 +77,21 @@ EntityViewer.queryOctree()
 
 <div class="api-entry">
 
+### setBoundaryLevelAdjust {#setBoundaryLevelAdjust}
+
+```js
+EntityViewer.setBoundaryLevelAdjust(boundaryLevelAdjust)
+```
+
+<div class="api-text" v-pre><p>Sets how small a thing may be for its distance and still be sent to this script. The default is 0. Each step down doubles the distance from which a thing is seen: -1 is twice as far, and -5 is 32 times. Numbers above 0 show less. Go only as far down as the script needs, because each step sends it more. Call <a href="#queryOctree">queryOctree</a> after it.</p></div>
+<div class="api-table" v-pre><strong>Parameters</strong><table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody>
+<tr><td><code>boundaryLevelAdjust</code></td><td>number</td><td><p>How many steps to adjust by, a whole number. The default is 0.</p></td></tr>
+</tbody></table></div>
+
+</div>
+
+<div class="api-entry">
+
 ### setCenterRadius {#setCenterRadius}
 
 ```js
@@ -168,24 +183,6 @@ EntityViewer.getVoxelSizeScale()
 :::
 
 <div class="api-returns" v-pre><strong>Returns:</strong> number <p>The voxel size scale.</p></div>
-
-</div>
-
-<div class="api-entry">
-
-### setBoundaryLevelAdjust {#setBoundaryLevelAdjust}
-
-```js
-EntityViewer.setBoundaryLevelAdjust(boundaryLevelAdjust)
-```
-
-::: warning Deprecated
-<div class="api-text" v-pre><p>This function is deprecated and will be removed.</p></div>
-:::
-
-<div class="api-table" v-pre><strong>Parameters</strong><table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody>
-<tr><td><code>boundaryLevelAdjust</code></td><td>number</td><td><p>The boundary level adjust factor.</p></td></tr>
-</tbody></table></div>
 
 </div>
 
