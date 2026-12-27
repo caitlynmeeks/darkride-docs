@@ -33,6 +33,16 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   opened by a number address, such as 127.0.0.1. When macOS asks whether Darkride can find devices on your local network,
   answer it. Even without an answer, Darkride kept trying in our tests and connected by itself in less than a minute. A fix
   is planned.
+- **Name tags, the loading screen and other parts of Darkride are gone, even after you install it again.** This can
+  happen if one of Darkride's own files was missing at some point when you opened it: its default scripts then stay
+  off. To turn them on again:
+  1. Install Darkride again, if you haven't yet, and open it.
+  2. In the **Settings** menu, tick **Developer Menu**.
+  3. Choose **Edit** > **Running Scripts...**, and click **Load defaults**. (The button shows about a second after you
+     tick **Developer Menu**.)
+  4. If you like, untick **Developer Menu** again.
+
+  A fix that stops this from happening is planned.
 
 ## Arriving in a world
 
