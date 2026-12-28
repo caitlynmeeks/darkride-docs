@@ -3268,7 +3268,7 @@ MyAvatar.setEnableMeshVisible(enabled)
 <tr><td><code>enabled</code></td><td>boolean</td><td><p><code>true</code> to show your avatar mesh, <code>false</code> to hide.</p></td></tr>
 </tbody></table></div>
 
-<div class="api-example" v-pre><strong>Example:</strong> <p>Make your avatar invisible for 10s.</p></div>
+<div class="api-example" v-pre><strong>Example:</strong> <p>Hide your avatar from yourself for 10s. Others still see it.</p></div>
 
 ```js
 MyAvatar.setEnableMeshVisible(false);

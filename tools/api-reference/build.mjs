@@ -143,6 +143,11 @@ const fixes = [
   [/"https:\/\/files\.tivolicloud\.com\/maki\/sounds\/huggies\.wav"/g, '"https://example.com/sounds/huggies.wav"'],
   [/"http:\/\/content\.highfidelity\.com\/seefo\/production\/puck-attach\/vive_tracker_puck\.obj"/g,
     '"https://example.com/models/vive_tracker_puck.obj"'],
+  // a person's address works only in its long form
+  [/a\s+user\s+\(starts\s+with\s+<code>"@"<\/code>\)/g,
+    'a user (<code>"hifi://@"</code> and the username, e.g., <code>"hifi://@name"</code>)'],
+  // the switch changes the visitor's own view alone
+  [/Make\s+your\s+avatar\s+invisible\s+for\s+10s\./g, 'Hide your avatar from yourself for 10s. Others still see it.'],
 ]
 
 // on a page that still shows such a name after the fixes

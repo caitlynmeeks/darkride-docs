@@ -171,7 +171,7 @@ location.handleLookupString(address, fromSuggestions?)
 
 <div class="api-text" v-pre><p>Takes you to a specified metaverse address.</p></div>
 <div class="api-table" v-pre><strong>Parameters</strong><table><thead><tr><th>Name</th><th>Type</th><th>Default</th><th>Description</th></tr></thead><tbody>
-<tr><td><code>address</code></td><td>string</td><td></td><td><p>The address to go to: a <code>"hifi://"</code> address, an IP address (e.g., <code>"127.0.0.1"</code> or <code>"localhost"</code>), a world name, a named path on a world (starts with <code>"/"</code>), a position or position and orientation, or a user (starts with <code>"@"</code>).</p></td></tr>
+<tr><td><code>address</code></td><td>string</td><td></td><td><p>The address to go to: a <code>"hifi://"</code> address, an IP address (e.g., <code>"127.0.0.1"</code> or <code>"localhost"</code>), a world name, a named path on a world (starts with <code>"/"</code>), a position or position and orientation, or a user (<code>"hifi://@"</code> and the username, e.g., <code>"hifi://@name"</code>).</p></td></tr>
 <tr><td><code>fromSuggestions</code> <em>optional</em></td><td>boolean</td><td><code>false</code></td><td><p>Set to <code>true</code> if the address is obtained from the "Goto" dialog. Helps ensure that user's location history is correctly maintained.</p></td></tr>
 </tbody></table></div>
 <div class="api-returns" v-pre><strong>Returns:</strong> boolean </div>
