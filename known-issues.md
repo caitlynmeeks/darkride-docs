@@ -67,6 +67,10 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 
 ## Scripts and building
 
+- **Delete files on the website, not in Build mode.** In Build mode's **My Files**, the wrong file can be deleted if the
+  list refreshes while Darkride is asking you to confirm, for example just after another delete or an upload. Files
+  deleted in the app are gone for good; [on the website](/worlds/put-up-a-world), they go to the **Trash** for 30 days.
+  We're fixing this.
 - **In Build mode, pressing Delete or Backspace right after you drag a model or image in from My Files can delete
   the file from My Files instead of the copy in the world.** It can't be brought back, and every world that uses it
   loses it. After you drop something, click it in the view before you press Delete. If a box says "Every world that
@@ -313,6 +317,9 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   stays smooth. We're looking into it.
 - **On a moving vehicle (the monorail, a car, a moving platform), its railings and things you carry can flick back
   slightly for a moment now and then.** The vehicle itself stays smooth. We're looking into it.
+- **A dynamic entity doesn't ride along with a moving platform that's its parent, unless the platform has Reference
+  Frame turned on.** Without it, the entity stays where it was while the platform goes on. Turn **Dynamic** off for that
+  entity, and it rides along. A fix is planned.
 - **On the monorail or in a car, kart or rover, the ride can jump forward or back for a moment when your
   connection's ping changes,** and once more about half a minute after it settles. Only you see the jump; if you're
   driving, steering can also feel rougher while it lasts. A steadier connection (wired, or strong Wi-Fi rather than
