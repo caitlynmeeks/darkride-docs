@@ -88,9 +88,9 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   before you save: it may hold only part of your typing, and saving replaces your script with it. A fix is planned.
 - **A script that adds an entity and changes or deletes it right away can lose the change or the delete,** with no error:
   it can reach the server before the entity does, and the server drops it. Your script sees it as if it had worked, but
-  the world never gets it. This happens most in agent scripts, and in the app with the first entity a script adds after
-  you arrive in a world. Put every property into the `Entities.addEntity` call. When that isn't possible, such as with two
-  entities that refer to each other, add both, wait two seconds, then change the first one:
+  the world never gets it. This happens most in agent scripts and entity server scripts, and in the app with the first
+  entity a script adds after you arrive in a world. Put every property into the `Entities.addEntity` call. When that isn't
+  possible, such as with two entities that refer to each other, add both, wait two seconds, then change the first one:
 
   ```js
   Script.setTimeout(function () {
@@ -98,8 +98,8 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   }, 2000);
   ```
 
-  This replaces the entity's whole `userData`, so put everything it needs into it. Avatar entities and local entities
-  don't have this problem. A fix is planned.
+  This replaces the entity's whole `userData`, so put everything it needs into it. Wait two seconds before you delete an
+  entity you've just added, too. Avatar entities and local entities don't have this problem. A fix is planned.
 - **If a world stops answering while you're building, your latest changes can be lost.** For about half a minute
   nothing tells you, and Build mode looks normal; then a window says Darkride can't reach the world. If the world comes
   back sooner, you may see no sign at all. Anything you added, moved, changed or deleted in that time may never have
