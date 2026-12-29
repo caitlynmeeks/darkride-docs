@@ -86,6 +86,20 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
   Inspector, and before you close the Code panel. Otherwise, most of what you typed since your last save can be lost.
   Switching scripts in the Code panel's own list keeps everything. If a script comes back marked as changed, read it
   before you save: it may hold only part of your typing, and saving replaces your script with it. A fix is planned.
+- **A script that adds an entity and changes or deletes it right away can lose the change or the delete,** with no error:
+  it can reach the server before the entity does, and the server drops it. Your script sees it as if it had worked, but
+  the world never gets it. This happens most in agent scripts, and in the app with the first entity a script adds after
+  you arrive in a world. Put every property into the `Entities.addEntity` call. When that isn't possible, such as with two
+  entities that refer to each other, add both, wait two seconds, then change the first one:
+
+  ```js
+  Script.setTimeout(function () {
+      Entities.editEntity(firstID, { userData: JSON.stringify({ partner: secondID }) });
+  }, 2000);
+  ```
+
+  This replaces the entity's whole `userData`, so put everything it needs into it. Avatar entities and local entities
+  don't have this problem. A fix is planned.
 - **If a world stops answering while you're building, your latest changes can be lost.** For about half a minute
   nothing tells you, and Build mode looks normal; then a window says Darkride can't reach the world. If the world comes
   back sooner, you may see no sign at all. Anything you added, moved, changed or deleted in that time may never have
@@ -320,6 +334,9 @@ What doesn't work yet in Darkride 1.1.5.3, and what to do instead. Found somethi
 - **A dynamic entity doesn't ride along with a moving platform that's its parent, unless the platform has Reference
   Frame turned on.** Without it, the entity stays where it was while the platform goes on. Turn **Dynamic** off for that
   entity, and it rides along. A fix is planned.
+- **A loose dynamic entity on a moving platform may never quite come to rest.** On a platform that has Reference Frame
+  turned on, such as a train car, it rides along, but it may keep sending updates to everyone nearby, even when it looks
+  still. If it doesn't need to move by itself, turn **Dynamic** off and make the platform its parent. A fix is planned.
 - **On the monorail or in a car, kart or rover, the ride can jump forward or back for a moment when your
   connection's ping changes,** and once more about half a minute after it settles. Only you see the jump; if you're
   driving, steering can also feel rougher while it lasts. A steadier connection (wired, or strong Wi-Fi rather than
